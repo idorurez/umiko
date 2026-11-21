@@ -120,9 +120,28 @@
 		(remove_unused_layers no)
 		(uuid "1bac68c5-2d34-4793-a822-6e1044f08e9e")
 	)
-	(model "${KIPRJMOD}/3d/LS011B7DH03_Breakout.wrl"
-		(at (xyz 0 0 2.5))
-		(scale (xyz 1 1 1))
-		(rotate (xyz 0 0 0))
+			(model "${KIPRJMOD}/3d/LS011B7DH03_LCD.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
 	)
+	(model "${KIPRJMOD}/3d/LS011B7DH03_Socket315.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+
+
 )

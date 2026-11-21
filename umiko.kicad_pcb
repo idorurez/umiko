@@ -26898,9 +26898,9 @@
 			(uuid "8e3d12b4-daaf-4298-a22b-be6066fa084d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d/LS011B7DH03_Breakout.wrl"
+						(model "${KIPRJMOD}/3d/LS011B7DH03_LCD.step"
 			(offset
-				(xyz 0 0 63.49999905)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26909,6 +26909,19 @@
 				(xyz 0 0 0)
 			)
 		)
+		(model "${KIPRJMOD}/3d/LS011B7DH03_Socket315.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+
+
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
