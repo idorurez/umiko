@@ -200,7 +200,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -215,12 +215,6 @@
 		(path "/00000000-0000-0000-0000-0000604f811c")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -424,18 +418,7 @@
 			(uuid "2624a3aa-9ce4-4033-8d1a-6eaaf0785078")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col0_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "1e201ebc-3153-4213-93ee-c51bc89dc4c6")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -445,8 +428,19 @@
 			(pintype "passive")
 			(uuid "9fc7154f-de5d-473f-9335-6fdd4c09dce3")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col0_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "1e201ebc-3153-4213-93ee-c51bc89dc4c6")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -457,7 +451,7 @@
 			(uuid "4c5ecf30-71a9-4608-a282-04295c557a75")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -533,7 +527,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -548,12 +542,6 @@
 		(path "/00000000-0000-0000-0000-000000000081")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -757,18 +745,7 @@
 			(uuid "75163ac7-ba6b-4f74-87d6-2bf508e6134f")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col1_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "aa74f976-e476-49ed-996b-eba82dd5c879")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -778,19 +755,19 @@
 			(pintype "passive")
 			(uuid "081d2e8d-dcd7-42d8-96ce-c47adb50d29c")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_36-A)")
-			(pinfunction "ROW_2")
+			(net "col1_R")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "7e24f9c3-af16-4970-a748-b80820da610d")
+			(uuid "aa74f976-e476-49ed-996b-eba82dd5c879")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -799,6 +776,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "64e60668-63ff-47b6-9fa6-b9edd33f2fe9")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_36-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "7e24f9c3-af16-4970-a748-b80820da610d")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -866,7 +854,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -881,12 +869,6 @@
 		(path "/00000000-0000-0000-0000-000000000291")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -1090,7 +1072,7 @@
 			(uuid "ecdc52bd-1203-4019-b3fc-2f5b30cf790f")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -1101,7 +1083,7 @@
 			(uuid "884bfcc2-2b16-4a2f-8d6f-d13c2b3d2a46")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -1112,7 +1094,7 @@
 			(uuid "76e749b6-962e-4b48-8592-9c6c1ff06384")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -1123,7 +1105,7 @@
 			(uuid "133964cf-dbb4-4e06-b1a0-0e2aadd604d5")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -1199,7 +1181,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1214,12 +1196,6 @@
 		(path "/00000000-0000-0000-0000-000000000101")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -1423,7 +1399,7 @@
 			(uuid "89667701-eb67-4b2f-a877-0aa7e33e7f7a")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -1434,7 +1410,7 @@
 			(uuid "cb88ea64-3ac2-46db-a328-b79d4b5d3fbb")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -1445,18 +1421,7 @@
 			(uuid "c3df9771-15d4-403a-a1ee-5fb220c61d47")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_44-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "ecedab49-5bb4-4621-8325-41697a4e1453")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -1465,6 +1430,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "12767e3e-0233-44df-ae87-99b4c9262e68")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_44-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "ecedab49-5bb4-4621-8325-41697a4e1453")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -1532,7 +1508,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1547,12 +1523,6 @@
 		(path "/00000000-0000-0000-0000-000000000411")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -1756,18 +1726,7 @@
 			(uuid "6e909e76-c7f0-4d28-8df3-34d5139d380a")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col1_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "c0730b6d-8a8f-475b-b9ce-e592cc06ab6b")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -1777,8 +1736,19 @@
 			(pintype "passive")
 			(uuid "ca4fd7bb-dc28-45bb-bbde-063c4329e3ca")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col1_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "c0730b6d-8a8f-475b-b9ce-e592cc06ab6b")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -1789,7 +1759,7 @@
 			(uuid "582b9318-6026-467d-a93e-fe07801628a2")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -1865,7 +1835,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1880,12 +1850,6 @@
 		(path "/00000000-0000-0000-0000-000000000271")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -2089,7 +2053,7 @@
 			(uuid "aa661908-1fda-4785-af89-7b81c7f93e36")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -2100,7 +2064,7 @@
 			(uuid "da66a6ba-1298-4e25-88d5-b389b4f29299")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -2111,7 +2075,7 @@
 			(uuid "3e81fec0-3488-4c31-9aad-49052124ddaf")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -2122,7 +2086,7 @@
 			(uuid "44b56977-91c3-4814-b778-f5b039fb94bb")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -2198,7 +2162,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2213,12 +2177,6 @@
 		(path "/00000000-0000-0000-0000-000000000641")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -2422,7 +2380,7 @@
 			(uuid "3b83622b-1916-4b2e-ae2f-fb989ecb0e28")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -2433,7 +2391,7 @@
 			(uuid "b5918fb7-f536-4d59-9513-caa16cd04db5")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -2444,18 +2402,7 @@
 			(uuid "ba058efb-aa90-4748-b778-8688b8bc0c7f")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_48-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "201080a6-e81a-400a-b8f5-31e4e6e0d392")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -2464,6 +2411,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "783ec50b-2a76-4386-ab75-460bc600b151")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_48-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "201080a6-e81a-400a-b8f5-31e4e6e0d392")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -2531,7 +2489,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2546,12 +2504,6 @@
 		(path "/00000000-0000-0000-0000-000000000421")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -2755,7 +2707,7 @@
 			(uuid "400b924f-f42c-4bea-a1c8-a975061e33d8")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -2766,7 +2718,7 @@
 			(uuid "cf6c619b-f905-4749-b4d2-f5562115ce36")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -2777,18 +2729,7 @@
 			(uuid "09dd26f3-9c14-4679-b412-f13cba2389af")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_42-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "723150b8-da82-4bbe-9c96-3c4d7730ec07")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -2797,6 +2738,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "857106c0-dc82-4ee1-8979-1f9ad812ede0")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_42-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "723150b8-da82-4bbe-9c96-3c4d7730ec07")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -2864,7 +2816,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2879,12 +2831,6 @@
 		(path "/00000000-0000-0000-0000-000000000551")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -3088,18 +3034,7 @@
 			(uuid "e772edec-9fce-427c-9a46-dc14f3cf7bc7")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col2_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "551eadf1-d9b4-4992-86b4-53bfd73330ee")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -3109,19 +3044,19 @@
 			(pintype "passive")
 			(uuid "01809bc1-bafc-4899-b178-3b5d15226bf9")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_43-A)")
-			(pinfunction "ROW_2")
+			(net "col2_R")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "d9036980-6d8e-4c36-a9e2-588ebda6031b")
+			(uuid "551eadf1-d9b4-4992-86b4-53bfd73330ee")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -3130,6 +3065,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "7cd41d73-2d80-444a-a20f-7a045830e82d")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_43-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "d9036980-6d8e-4c36-a9e2-588ebda6031b")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -3197,7 +3143,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch with stab cutouts"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3212,12 +3158,6 @@
 		(path "/00000000-0000-0000-0000-0000608ff416")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -3494,7 +3434,7 @@
 			(uuid "20000000-0000-0000-0000-000000000012")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -3505,7 +3445,7 @@
 			(uuid "20000000-0000-0000-0000-000000000021")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -3516,18 +3456,7 @@
 			(uuid "20000000-0000-0000-0000-000000000020")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_35-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "20000000-0000-0000-0000-000000000023")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -3536,6 +3465,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "20000000-0000-0000-0000-000000000022")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_35-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "20000000-0000-0000-0000-000000000023")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -3749,7 +3689,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch with stab cutouts"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3764,12 +3704,6 @@
 		(path "/00000000-0000-0000-0000-000000000581")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -4046,18 +3980,7 @@
 			(uuid "6070a08d-999f-4bf5-8bc2-c62e69a437c0")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col6_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "b0507ae9-8e6a-4eb1-b883-b103a2ae2512")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -4067,8 +3990,19 @@
 			(pintype "passive")
 			(uuid "9b9885b3-8807-4e05-bc24-c7246186dfb4")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col6_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "b0507ae9-8e6a-4eb1-b883-b103a2ae2512")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -4079,7 +4013,7 @@
 			(uuid "7bc2c94e-4452-4270-84e4-0640b9eee2ca")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -4155,7 +4089,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4170,12 +4104,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7ff0")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -4379,18 +4307,7 @@
 			(uuid "d2d06994-ac61-4c33-9ba0-304fe1ff80b7")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col3_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "f1dadd0b-4d1e-404f-9bea-680b0fb10a56")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -4400,19 +4317,19 @@
 			(pintype "passive")
 			(uuid "3630c0b9-61f0-41a6-a2b9-39cf7938ac40")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_45-A)")
-			(pinfunction "ROW_2")
+			(net "col3_R")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "0e147771-30fa-4a8a-9a1a-9364d4ce92fa")
+			(uuid "f1dadd0b-4d1e-404f-9bea-680b0fb10a56")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -4421,6 +4338,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "14226669-5379-42fe-81a6-1cd512124d8d")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_45-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "0e147771-30fa-4a8a-9a1a-9364d4ce92fa")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -4488,7 +4416,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4503,12 +4431,6 @@
 		(path "/00000000-0000-0000-0000-0000604f8121")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -4712,7 +4634,7 @@
 			(uuid "363f6941-c9a0-413c-8180-6e23bed8f5c1")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -4723,7 +4645,7 @@
 			(uuid "8b053877-8c57-4634-9ffd-9aabf01c5b59")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -4734,7 +4656,7 @@
 			(uuid "8d58a8b6-c5da-4e2b-bc95-87c6eb077951")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -4745,7 +4667,7 @@
 			(uuid "75ca272b-e6b2-44e5-8740-eea4a125db0d")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -4821,7 +4743,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4836,12 +4758,6 @@
 		(path "/00000000-0000-0000-0000-000069452587")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -5045,7 +4961,7 @@
 			(uuid "d69a7ed9-b4e5-4ac6-bc6a-ea9cfca0c2b5")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -5056,7 +4972,7 @@
 			(uuid "c7e1e70f-a235-4fbf-9d97-633791b97807")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -5067,7 +4983,7 @@
 			(uuid "2067b90e-9c26-4b26-beeb-ab5e3448165e")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -5078,7 +4994,7 @@
 			(uuid "ee04553b-1318-49ec-bcd9-d0a2023e0b62")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -5154,7 +5070,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5169,12 +5085,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7fe0")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -5378,18 +5288,7 @@
 			(uuid "7269a0c9-270a-4ca4-8c1d-dcaac4abd59d")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col5_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "e55ca369-25f4-4ee1-aedb-f23050fd632e")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -5399,8 +5298,19 @@
 			(pintype "passive")
 			(uuid "98cf0e1b-a651-4a2e-83a2-8489936886b6")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col5_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "e55ca369-25f4-4ee1-aedb-f23050fd632e")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -5411,7 +5321,7 @@
 			(uuid "6bfac5fc-815b-4373-aa25-3e51d11d076b")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -5487,7 +5397,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5502,12 +5412,6 @@
 		(path "/00000000-0000-0000-0000-0000604f8112")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -5711,18 +5615,7 @@
 			(uuid "ae6bac83-5b7c-4a24-9362-512b6d27361c")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col4_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "e90e97a3-604d-4495-b3bc-405176fc0921")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -5732,19 +5625,19 @@
 			(pintype "passive")
 			(uuid "8052cfcf-e460-48b4-aa09-ef18d9af7e1f")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_49-A)")
-			(pinfunction "ROW_2")
+			(net "col4_R")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "798249a3-b8e1-4ead-87cc-9ab997ce8eca")
+			(uuid "e90e97a3-604d-4495-b3bc-405176fc0921")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -5753,6 +5646,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "633f2ebe-c06b-4d66-a95f-883dee0cc54e")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_49-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "798249a3-b8e1-4ead-87cc-9ab997ce8eca")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -5820,7 +5724,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5835,12 +5739,6 @@
 		(path "/00000000-0000-0000-0000-0000604f811e")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -6044,18 +5942,7 @@
 			(uuid "9d29e6c3-818e-428f-9913-97c02fdb410f")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col1_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "3697a9bd-3fc6-4d3c-b59f-46b80faebceb")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -6065,8 +5952,19 @@
 			(pintype "passive")
 			(uuid "e8dbdcac-d824-4aba-9498-1f22488ed7d5")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col1_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "3697a9bd-3fc6-4d3c-b59f-46b80faebceb")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -6077,7 +5975,7 @@
 			(uuid "910b7b0d-b30f-4bb3-9bae-fcc0c6d4217c")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -6153,7 +6051,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6168,12 +6066,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7fee")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -6377,7 +6269,7 @@
 			(uuid "d0354675-ea63-4bfc-ac4a-4e0d3f17e539")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -6388,7 +6280,7 @@
 			(uuid "18326434-0589-4512-bd0a-07bc54fef974")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -6399,18 +6291,7 @@
 			(uuid "803ac0e3-f0a2-46be-9a22-5a258934aa93")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_41-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "4fea265f-29f5-441c-88a5-5db03bcd951a")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -6419,6 +6300,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "f791b913-a9da-401e-9bb7-dc48351d63c2")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_41-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "4fea265f-29f5-441c-88a5-5db03bcd951a")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -6486,7 +6378,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6501,12 +6393,6 @@
 		(path "/00000000-0000-0000-0000-0000604f801d")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -6710,18 +6596,7 @@
 			(uuid "f310fc07-874b-40e4-92a6-2e3603519236")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col6_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "e2a517f7-88e3-4af7-920b-ae61cd07e2ea")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -6731,8 +6606,19 @@
 			(pintype "passive")
 			(uuid "1d6fe9c9-f8c6-4105-9926-e2fb02fc0bbd")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col6_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "e2a517f7-88e3-4af7-920b-ae61cd07e2ea")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -6743,7 +6629,7 @@
 			(uuid "c09af384-6d25-47e1-859f-0a22d82facab")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -6819,7 +6705,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6834,12 +6720,6 @@
 		(path "/00000000-0000-0000-0000-0000694525d5")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -7043,18 +6923,7 @@
 			(uuid "74ec6e0b-693e-40f9-afc1-5a95a975e2a3")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col1_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "f86432d0-2768-4eb0-8307-2d447e4c1f95")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -7064,8 +6933,19 @@
 			(pintype "passive")
 			(uuid "ed752dd0-d888-4f41-89c8-ca3ec164ed2c")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col1_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "f86432d0-2768-4eb0-8307-2d447e4c1f95")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -7076,7 +6956,7 @@
 			(uuid "712a922c-2120-4174-91ca-d4476fffcda6")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -7152,7 +7032,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7167,12 +7047,6 @@
 		(path "/00000000-0000-0000-0000-0000604f8014")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -7376,18 +7250,7 @@
 			(uuid "1e03dbb2-ab1d-413c-a845-78780c4f88c4")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col4_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "2a2a20ba-648b-4f35-b267-4a5324b541a8")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -7397,8 +7260,19 @@
 			(pintype "passive")
 			(uuid "2026d5ed-6df3-49cd-9280-bc92f4759bc7")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col4_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "2a2a20ba-648b-4f35-b267-4a5324b541a8")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -7409,7 +7283,7 @@
 			(uuid "94a4c859-0d5d-46b3-bd70-591673bf896d")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -7485,7 +7359,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7500,12 +7374,6 @@
 		(path "/00000000-0000-0000-0000-0000604f8001")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -7709,7 +7577,7 @@
 			(uuid "f38f10aa-c9ed-4cbd-b4f4-ef8a22dc4d64")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -7720,7 +7588,7 @@
 			(uuid "65c9f624-3842-4f50-8ed6-092f4047a845")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -7731,7 +7599,7 @@
 			(uuid "5210f3a9-2bd3-4de9-b4bc-51aab606e002")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -7742,7 +7610,7 @@
 			(uuid "95dda260-6414-46d5-99dc-2c72df729304")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -7818,7 +7686,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7833,12 +7701,6 @@
 		(path "/00000000-0000-0000-0000-0000604f812e")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -8042,18 +7904,7 @@
 			(uuid "50097be1-6f0b-4c33-b5d5-3baf4361dce0")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col5_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "771ab2f2-ec1b-4b55-82b7-9aea82dcdfcc")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -8063,8 +7914,19 @@
 			(pintype "passive")
 			(uuid "58a4a94d-8426-4590-968d-9d943fdba480")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col5_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "771ab2f2-ec1b-4b55-82b7-9aea82dcdfcc")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -8075,7 +7937,7 @@
 			(uuid "f09bfa00-88f6-49bc-aff0-809665768519")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -8151,7 +8013,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8166,12 +8028,6 @@
 		(path "/00000000-0000-0000-0000-0000604f8137")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -8375,18 +8231,7 @@
 			(uuid "0b14c0be-3b5a-4adf-8b09-1f7970b87668")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col0_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "a6128be9-71dc-4a6c-a9be-7771bbef69dc")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -8396,8 +8241,19 @@
 			(pintype "passive")
 			(uuid "e4b5f9c9-7296-4ad9-abe1-37222de4658e")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col0_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "a6128be9-71dc-4a6c-a9be-7771bbef69dc")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -8408,7 +8264,7 @@
 			(uuid "1ae65aee-1e4f-4718-ab80-068223dca4f0")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -8484,7 +8340,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8499,12 +8355,6 @@
 		(path "/00000000-0000-0000-0000-0000694525bf")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -8708,18 +8558,7 @@
 			(uuid "7da9785a-418a-4348-8a33-7a29b1f4acae")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col3_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "a88629cf-7f1f-492e-82fe-406f44b9e4bb")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -8729,19 +8568,19 @@
 			(pintype "passive")
 			(uuid "5482d924-1c23-474f-8e2d-53fee9a3ad30")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_46-A)")
-			(pinfunction "ROW_2")
+			(net "col3_R")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "4cc68461-8144-4926-919b-060fcb75dbe9")
+			(uuid "a88629cf-7f1f-492e-82fe-406f44b9e4bb")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -8750,6 +8589,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "73e87ca6-c41f-4a6a-b219-b3ea14b3ee05")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_46-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "4cc68461-8144-4926-919b-060fcb75dbe9")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -8817,7 +8667,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8832,12 +8682,6 @@
 		(path "/00000000-0000-0000-0000-0000604f8012")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -9041,7 +8885,7 @@
 			(uuid "0dd35558-ae17-48e2-878a-1f4bbef2f679")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -9052,7 +8896,7 @@
 			(uuid "c51fe873-00e3-4347-af36-cab20d04dcc8")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -9063,18 +8907,7 @@
 			(uuid "ec8c4ba7-a709-4b2e-9060-3a461507e542")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_47-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "b87dc989-fee1-4fb5-a6d6-4bc21a9d7905")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -9083,6 +8916,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "a30cb7e9-2937-43fa-a36f-29140e2917e4")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_47-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "b87dc989-fee1-4fb5-a6d6-4bc21a9d7905")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -9150,7 +8994,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9165,12 +9009,6 @@
 		(path "/00000000-0000-0000-0000-0000604f801f")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -9374,18 +9212,7 @@
 			(uuid "0527f81c-115f-4acb-9a07-41142fb19e9a")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col7_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "2f7a5e8f-7707-4d22-bea0-26ac9fc08a16")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -9395,19 +9222,19 @@
 			(pintype "passive")
 			(uuid "8b2dad87-960b-4ab7-86be-d1d8b2cdff5a")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_63-A)")
-			(pinfunction "ROW_2")
+			(net "col7_R")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "b54f9595-a135-4873-b2f7-1790e7ce7722")
+			(uuid "2f7a5e8f-7707-4d22-bea0-26ac9fc08a16")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -9416,6 +9243,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "049dd1bd-913b-4b45-8b97-35626a98bc78")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_63-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "b54f9595-a135-4873-b2f7-1790e7ce7722")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -9483,7 +9321,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch with stab cutouts"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9498,12 +9336,6 @@
 		(path "/00000000-0000-0000-0000-0000694525c5")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -9780,7 +9612,7 @@
 			(uuid "1b971aaa-3e18-4bb3-9d7f-3c25d99e868e")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -9791,7 +9623,7 @@
 			(uuid "c3711f56-50f2-4230-b8f6-9e401e02b276")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -9802,7 +9634,7 @@
 			(uuid "6ed41dde-af0a-4334-9f6d-6a4b404d1f4a")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -9813,7 +9645,7 @@
 			(uuid "1fedc159-7909-4235-ab0a-48a4921ba022")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -9889,7 +9721,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9904,12 +9736,6 @@
 		(path "/00000000-0000-0000-0000-0000694525ab")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -10113,7 +9939,7 @@
 			(uuid "ad3f247d-bc75-426e-ab65-07df676f9f2e")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -10124,7 +9950,7 @@
 			(uuid "f384b3c2-44ee-40df-bb3c-34489925ef67")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -10135,7 +9961,7 @@
 			(uuid "9a4fdc80-4e0b-4b48-b6a0-721ad345675a")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -10146,7 +9972,7 @@
 			(uuid "2724852c-111a-45e6-98bb-861d86e15b99")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -10222,7 +10048,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10237,12 +10063,6 @@
 		(path "/00000000-0000-0000-0000-0000694525c1")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -10446,7 +10266,7 @@
 			(uuid "5bf16430-1d66-4803-b7b6-8919f577d5be")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -10457,7 +10277,7 @@
 			(uuid "f2ca29f3-6050-425b-9e3f-7a721fa7af3a")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -10468,18 +10288,7 @@
 			(uuid "b9b47072-c452-4942-b15f-bed5fd1388d7")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_51-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "b040bfdc-1c95-432b-bce5-5eb423506a2e")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -10488,6 +10297,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "1d968522-4c11-4ac5-afa6-c522a5b8b8a0")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_51-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "b040bfdc-1c95-432b-bce5-5eb423506a2e")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -10555,7 +10375,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10570,12 +10390,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7fdc")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -10779,18 +10593,7 @@
 			(uuid "0cc2e13c-1527-4bf6-a9f7-ef97ac636c8c")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col0_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "4fbeb5a9-9012-4103-a09d-e89e7de63e54")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -10800,8 +10603,19 @@
 			(pintype "passive")
 			(uuid "2db237c7-d7f1-42db-bb7d-15df96acdbfb")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col0_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "4fbeb5a9-9012-4103-a09d-e89e7de63e54")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -10812,7 +10626,7 @@
 			(uuid "8a9a256d-ffbc-4cbc-9e13-b3c7b620cfbf")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -10888,7 +10702,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10903,12 +10717,6 @@
 		(path "/00000000-0000-0000-0000-0000604f801b")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -11112,18 +10920,7 @@
 			(uuid "243358c3-dd8a-4c08-acf1-3cb74597b358")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col4_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "a747a56f-c64c-4f62-92c3-e41d36012075")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -11133,19 +10930,19 @@
 			(pintype "passive")
 			(uuid "4a7273a5-e031-49b4-a1a1-a56230bc37fc")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_53-A)")
-			(pinfunction "ROW_2")
+			(net "col4_R")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "cb0be0cf-5df5-4364-b55d-f178dfca1daa")
+			(uuid "a747a56f-c64c-4f62-92c3-e41d36012075")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -11154,6 +10951,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "807eebc7-4252-45e9-a993-9886ab884792")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_53-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "cb0be0cf-5df5-4364-b55d-f178dfca1daa")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -11221,7 +11029,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch with stab cutouts"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11236,12 +11044,6 @@
 		(path "/00000000-0000-0000-0000-00006945258f")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -11518,18 +11320,7 @@
 			(uuid "5c4ab26f-7bc2-4a3d-b445-b87edf1bc2cf")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col7_R")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "04ff9153-184d-4f2d-ae84-dde9e2277698")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -11539,8 +11330,19 @@
 			(pintype "passive")
 			(uuid "f9bc5a05-a2a0-4e55-a44c-1100f6d575ba")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col7_R")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "04ff9153-184d-4f2d-ae84-dde9e2277698")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -11551,7 +11353,7 @@
 			(uuid "202e83d6-1608-4494-9708-24b447c14563")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -11627,7 +11429,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11642,12 +11444,6 @@
 		(path "/00000000-0000-0000-0000-000000000051")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -11851,7 +11647,7 @@
 			(uuid "b6d5e46e-8d7d-45b9-a672-5849935144fb")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -11862,7 +11658,7 @@
 			(uuid "21441701-0e79-4f11-8196-92758c114330")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -11873,7 +11669,7 @@
 			(uuid "83070b23-ad64-4f4c-acf9-5d43c5297f18")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -11884,7 +11680,7 @@
 			(uuid "444ddc3d-aa2f-4f86-a967-9390fab27e54")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -11960,7 +11756,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11975,12 +11771,6 @@
 		(path "/00000000-0000-0000-0000-000000000041")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -12184,18 +11974,7 @@
 			(uuid "b3e6e874-68b5-424f-8887-4784920c13f2")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col4_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "339775cf-7dfd-4894-b934-572ed5fbdc90")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -12205,8 +11984,19 @@
 			(pintype "passive")
 			(uuid "fa28a6bb-b777-4842-b6ad-ebaf10e71a97")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col4_L")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "339775cf-7dfd-4894-b934-572ed5fbdc90")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -12217,7 +12007,7 @@
 			(uuid "d5f394a1-639f-449e-80c5-7debada95f11")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -12293,7 +12083,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12308,12 +12098,6 @@
 		(path "/00000000-0000-0000-0000-000000000481")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -12517,7 +12301,7 @@
 			(uuid "45367fd2-f56d-469d-9f6f-ad2f8488a6dc")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -12528,7 +12312,7 @@
 			(uuid "93655e26-c873-4262-a24b-9aeedf2bf0e6")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -12539,18 +12323,7 @@
 			(uuid "3e47c935-616d-4ff7-9949-63c3b4bdd0cb")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_11-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "fba68270-08ab-4da8-820b-73e315e14a43")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -12559,6 +12332,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "5d798f28-1b6a-4305-b53e-3e16d006de64")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_11-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "fba68270-08ab-4da8-820b-73e315e14a43")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -12626,7 +12410,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12641,12 +12425,6 @@
 		(path "/00000000-0000-0000-0000-000000000491")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -12850,7 +12628,7 @@
 			(uuid "836bf1d2-5e7c-4a20-b760-d6af9598ee28")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -12861,7 +12639,7 @@
 			(uuid "9d45a535-8713-47dd-b2bc-83948488dab2")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -12872,7 +12650,7 @@
 			(uuid "4fc8468b-3242-4392-a7a5-73f458c8c56e")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -12883,7 +12661,7 @@
 			(uuid "573067df-0184-4a8d-b73b-df9e4da7ec1e")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -12959,7 +12737,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12974,12 +12752,6 @@
 		(path "/00000000-0000-0000-0000-000000000061")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -13183,18 +12955,7 @@
 			(uuid "7aac0ba6-642f-4e1c-8c04-32a4edcd32bc")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col6_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "4b3cbdf7-0424-427b-a929-1b1e83070af7")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -13204,19 +12965,19 @@
 			(pintype "passive")
 			(uuid "88de8d75-d110-44bf-8351-693baeeea549")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_26-A)")
-			(pinfunction "ROW_2")
+			(net "col6_L")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "3e0882d1-e6e0-4709-914c-01ac438b8767")
+			(uuid "4b3cbdf7-0424-427b-a929-1b1e83070af7")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -13225,6 +12986,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "c822c4e8-a2f7-4b5e-89c7-fbef4903cf3f")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_26-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "3e0882d1-e6e0-4709-914c-01ac438b8767")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -13292,7 +13064,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13307,12 +13079,6 @@
 		(path "/00000000-0000-0000-0000-000069452577")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -13516,7 +13282,7 @@
 			(uuid "b0dcaa54-b66d-4330-bf84-7dd70b9a1550")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -13527,7 +13293,7 @@
 			(uuid "94353310-d6b3-4b97-945b-2ce202091997")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -13538,7 +13304,7 @@
 			(uuid "5d4b337b-bc57-4d13-a3b7-2af7c1d14f1e")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -13549,7 +13315,7 @@
 			(uuid "24efa9f5-0cbd-4898-863e-9e918573d22b")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -13625,7 +13391,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13640,12 +13406,6 @@
 		(path "/00000000-0000-0000-0000-000069452579")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -13849,18 +13609,7 @@
 			(uuid "b968c40b-5f25-461b-a3a1-82555a82e8e4")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col2_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "ffba46c1-aa08-42f5-bf48-865a0a8bd67c")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -13870,8 +13619,19 @@
 			(pintype "passive")
 			(uuid "501c0cc3-f844-4904-962d-8ef2c84a7a17")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col2_L")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "ffba46c1-aa08-42f5-bf48-865a0a8bd67c")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -13882,7 +13642,7 @@
 			(uuid "c6da3c54-14ac-4192-b3dc-d43351559f5b")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -13958,7 +13718,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13973,12 +13733,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7fe9")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -14182,18 +13936,7 @@
 			(uuid "703766a3-595a-49dd-b5f3-c57dd8f64355")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col2_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "c8c749e6-bedd-4d2b-a1bd-ebed9a4a42fe")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -14203,19 +13946,19 @@
 			(pintype "passive")
 			(uuid "ceb6e107-8087-4b83-a000-fe2d347284da")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_9-A)")
-			(pinfunction "ROW_2")
+			(net "col2_L")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "3d377743-d8a4-4121-a1ea-128d5371d907")
+			(uuid "c8c749e6-bedd-4d2b-a1bd-ebed9a4a42fe")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -14224,6 +13967,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "e2086829-a23f-44fd-b857-bb64af789b50")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_9-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "3d377743-d8a4-4121-a1ea-128d5371d907")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -14291,7 +14045,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14306,12 +14060,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7fd5")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -14515,7 +14263,7 @@
 			(uuid "07639d6a-995f-4327-a83c-a14487dccae8")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -14526,7 +14274,7 @@
 			(uuid "9e628ae1-d0a4-4c0e-9ca7-9f1ee356f77a")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -14537,7 +14285,7 @@
 			(uuid "64850d5c-c9d3-41cf-b913-af980d6e6f7f")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -14548,7 +14296,7 @@
 			(uuid "60eac74e-4f89-4212-9914-235dbe005404")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -14624,7 +14372,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14639,12 +14387,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7fff")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -14848,18 +14590,7 @@
 			(uuid "357d84ca-cd54-4b9a-ba35-6ba3847e346d")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col6_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "5707cbe2-d7f9-403e-ae35-9a518884173b")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -14869,8 +14600,19 @@
 			(pintype "passive")
 			(uuid "8b411ef6-20e8-4ef2-af3d-4122b511eef4")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col6_L")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "5707cbe2-d7f9-403e-ae35-9a518884173b")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -14881,7 +14623,7 @@
 			(uuid "ac524471-5e54-46d1-9c27-51a822815534")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -14957,7 +14699,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14972,12 +14714,6 @@
 		(path "/00000000-0000-0000-0000-0000694525cf")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -15181,18 +14917,7 @@
 			(uuid "737585c0-d5bf-477d-93fc-528deb1d45b0")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col5_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "bbc9a616-3b82-45c6-ac16-d25e0af2642a")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -15202,8 +14927,19 @@
 			(pintype "passive")
 			(uuid "ffcf9858-3d94-4e47-9c63-8accf4ae2b7a")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col5_L")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "bbc9a616-3b82-45c6-ac16-d25e0af2642a")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -15214,7 +14950,7 @@
 			(uuid "77e2542b-f28e-49a9-a619-5295826ab7bc")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -15290,7 +15026,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15305,12 +15041,6 @@
 		(path "/00000000-0000-0000-0000-0000694525d1")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -15514,7 +15244,7 @@
 			(uuid "e2edbe1c-b968-4f40-bb14-6a34e0d1182c")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -15525,7 +15255,7 @@
 			(uuid "4813106c-a688-4799-be8f-b4b628e115fb")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -15536,18 +15266,7 @@
 			(uuid "13790e3f-41a7-4e28-8592-8d3dfbe8ad38")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_29-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "67dbbcbd-6091-4167-9ad3-a1dcdecd766a")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -15556,6 +15275,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "e07e6e29-1456-4b9c-aa75-68f05d35cc48")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_29-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "67dbbcbd-6091-4167-9ad3-a1dcdecd766a")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -15623,7 +15353,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15638,12 +15368,6 @@
 		(path "/00000000-0000-0000-0000-0000694525e1")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -15847,18 +15571,7 @@
 			(uuid "088a0f48-fd77-498c-906a-d38059fce9eb")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col1_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "6270d2a3-c471-4805-b89e-272b6ebb1d76")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -15868,8 +15581,19 @@
 			(pintype "passive")
 			(uuid "0de60df1-5ed0-4945-bc83-ae76d4b28b80")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col1_L")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "6270d2a3-c471-4805-b89e-272b6ebb1d76")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -15880,7 +15604,7 @@
 			(uuid "8d1895ea-58fb-4278-92e8-e10293d55ab6")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -15956,7 +15680,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15971,12 +15695,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7ffc")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -16180,18 +15898,7 @@
 			(uuid "5ad32054-dfe4-4872-9a08-ac6417a4060f")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col2_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "dd4234d6-65f5-4898-aa08-f08066b33d7f")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -16201,19 +15908,19 @@
 			(pintype "passive")
 			(uuid "ec497173-c664-4959-86d4-7131f34f4d75")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_10-A)")
-			(pinfunction "ROW_2")
+			(net "col2_L")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "0d2ab5f9-2abd-49f6-9437-34ed1dfd96da")
+			(uuid "dd4234d6-65f5-4898-aa08-f08066b33d7f")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -16222,6 +15929,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "9cc0170f-8c36-4e36-a094-157d029d4a43")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_10-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "0d2ab5f9-2abd-49f6-9437-34ed1dfd96da")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -16289,7 +16007,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16304,12 +16022,6 @@
 		(path "/00000000-0000-0000-0000-0000694525e2")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -16513,18 +16225,7 @@
 			(uuid "b780f861-56d0-4650-90ce-40fcec130aba")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col3_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "03eed0a4-d301-4c65-a336-537f1cd59157")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -16534,19 +16235,19 @@
 			(pintype "passive")
 			(uuid "1eacba32-2f3d-4db5-a7d4-e2acb5628df7")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_17-A)")
-			(pinfunction "ROW_2")
+			(net "col3_L")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "5c9340ec-36e7-481b-9f00-e19f45a3894c")
+			(uuid "03eed0a4-d301-4c65-a336-537f1cd59157")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -16555,6 +16256,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "7366199a-a001-46ca-8e59-9dbdcbd71031")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_17-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "5c9340ec-36e7-481b-9f00-e19f45a3894c")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -16622,7 +16334,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16637,12 +16349,6 @@
 		(path "/00000000-0000-0000-0000-000069452595")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -16846,18 +16552,7 @@
 			(uuid "af7a1006-fa5a-4538-aa4d-74748903eb01")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col3_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "f4cc1c16-d36c-41cc-a99d-c49de1b00a17")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -16867,8 +16562,19 @@
 			(pintype "passive")
 			(uuid "31b7c168-2e1a-4798-b19c-946e599fc952")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col3_L")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "f4cc1c16-d36c-41cc-a99d-c49de1b00a17")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -16879,7 +16585,7 @@
 			(uuid "14e73554-d862-4712-a592-ec92d80a24f5")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -16955,7 +16661,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16970,12 +16676,6 @@
 		(path "/00000000-0000-0000-0000-0000604f8119")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -17179,7 +16879,7 @@
 			(uuid "0ce0d4e6-6daa-4da2-a372-b612df55fc2b")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -17190,7 +16890,7 @@
 			(uuid "3ec3a2b1-a0f0-4bf5-81ca-93562df8cf7d")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -17201,7 +16901,7 @@
 			(uuid "474ce6a6-67d0-4660-8c5c-0657434f17b5")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -17212,7 +16912,7 @@
 			(uuid "92e6df72-65cf-4de6-ab81-ff00f451f47d")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -17288,7 +16988,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17303,12 +17003,6 @@
 		(path "/00000000-0000-0000-0000-0000694525b5")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -17512,7 +17206,7 @@
 			(uuid "dc60837d-52e5-43cb-bed5-c5ae571a143f")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -17523,7 +17217,7 @@
 			(uuid "b51a4ea1-0c4d-4db3-825d-969a967796db")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -17534,18 +17228,7 @@
 			(uuid "09327a0b-12dc-4a45-8b4f-f0717db92ae5")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_24-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "f19e301a-fa8a-4ff1-9dd9-8a5e6c939b69")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -17554,6 +17237,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "112e7227-017f-4397-bb87-6b8695cec0c7")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_24-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "f19e301a-fa8a-4ff1-9dd9-8a5e6c939b69")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -17621,7 +17315,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17636,12 +17330,6 @@
 		(path "/00000000-0000-0000-0000-0000604f813b")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -17845,7 +17533,7 @@
 			(uuid "ee6eb3c7-bc31-4004-8677-269a3a0e48aa")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -17856,7 +17544,7 @@
 			(uuid "2cba4e41-a68a-4b1e-8836-5beb87563aca")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -17867,18 +17555,7 @@
 			(uuid "1b60fa6d-c247-4613-a546-5e9b4ccfd0e2")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_4-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "2aa1eb47-9992-439b-8640-1fadbc2101ad")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -17887,6 +17564,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "22f61295-add3-4d9f-8d17-6232a6200a51")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_4-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "2aa1eb47-9992-439b-8640-1fadbc2101ad")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -17954,7 +17642,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17969,12 +17657,6 @@
 		(path "/00000000-0000-0000-0000-0000604f803c")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -18178,7 +17860,7 @@
 			(uuid "d4b4acf3-2f30-4f54-992d-930e140cdc85")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -18189,7 +17871,7 @@
 			(uuid "5cfef33b-c085-49c3-9e1a-7113545684ca")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -18200,7 +17882,7 @@
 			(uuid "7223ff48-91a8-48a2-9d1d-37105add4100")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -18211,7 +17893,7 @@
 			(uuid "5fc97e91-21d5-4583-9c37-2fd7d1c0b435")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -18287,7 +17969,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18302,12 +17984,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7feb")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -18511,18 +18187,7 @@
 			(uuid "62c88417-ff55-480f-9b9f-198f42c86709")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col6_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "a596c899-900b-4dd9-b6d0-f5bdb284bcd0")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -18532,8 +18197,19 @@
 			(pintype "passive")
 			(uuid "700c987e-986c-48db-90a4-603f80b9dd7a")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col6_L")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "a596c899-900b-4dd9-b6d0-f5bdb284bcd0")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -18544,7 +18220,7 @@
 			(uuid "0c32305c-8503-4823-937a-fa05fad1be23")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -18620,7 +18296,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18635,12 +18311,6 @@
 		(path "/00000000-0000-0000-0000-0000604f8126")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -18844,7 +18514,7 @@
 			(uuid "e887c59a-787a-4f29-bfbc-292331c2cd23")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -18855,7 +18525,7 @@
 			(uuid "39a63316-d601-48a7-a024-a8e0500ab416")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -18866,18 +18536,7 @@
 			(uuid "0725f0e4-a7a8-4bd3-ba61-294869b9cb2c")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_15-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "a81e15e0-5f5b-4a17-9573-5ff565a9a2b4")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -18886,6 +18545,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "4b9b10fc-b9cf-443d-9cb8-567a217ea57e")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_15-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "a81e15e0-5f5b-4a17-9573-5ff565a9a2b4")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -18953,7 +18623,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18968,12 +18638,6 @@
 		(path "/00000000-0000-0000-0000-0000604f811b")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -19177,18 +18841,7 @@
 			(uuid "5268a494-00e6-4b1d-8cd3-8c21a398d1e1")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col5_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "a0f923d0-9dc7-4a92-aa12-75aa6436cf1a")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -19198,8 +18851,19 @@
 			(pintype "passive")
 			(uuid "9aa93522-d9eb-42f2-9c12-d0b5b12d3c7a")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col5_L")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "a0f923d0-9dc7-4a92-aa12-75aa6436cf1a")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -19210,7 +18874,7 @@
 			(uuid "a813a9d8-a2bc-404e-8ee9-1933cc5b7549")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -19286,7 +18950,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch with stab cutouts"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19301,12 +18965,6 @@
 		(path "/00000000-0000-0000-0000-0000694525e4")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -19583,18 +19241,7 @@
 			(uuid "8ccc2f4b-c6ef-4bb8-8b7b-56011ebe1ed9")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col6_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "ef5720f7-f0ff-411b-9e9b-9ddca06c2d79")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -19604,19 +19251,19 @@
 			(pintype "passive")
 			(uuid "222e3114-76de-4fca-aea7-0f4817485235")
 		)
-		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D_30-A)")
-			(pinfunction "ROW_2")
+			(net "col6_L")
+			(pinfunction "COL_1")
 			(pintype "passive")
-			(uuid "c373deea-7c78-4435-890d-73c2f70c1d60")
+			(uuid "ef5720f7-f0ff-411b-9e9b-9ddca06c2d79")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -19625,6 +19272,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "a2aae9be-1873-4966-bebc-a860839f7f5b")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_30-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "c373deea-7c78-4435-890d-73c2f70c1d60")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -19692,7 +19350,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19707,12 +19365,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7ffd")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -19916,18 +19568,7 @@
 			(uuid "12d0e040-01bd-4fb0-8290-72cbdd6209ec")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col4_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "b6db2a6e-64c1-4ddf-8d86-509c25435561")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -19937,8 +19578,19 @@
 			(pintype "passive")
 			(uuid "491be486-49d1-49e6-a4b8-5062daf02583")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col4_L")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "b6db2a6e-64c1-4ddf-8d86-509c25435561")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -19949,7 +19601,7 @@
 			(uuid "b71d13ef-8173-4758-9563-ad168b1a4512")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20025,7 +19677,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20040,12 +19692,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7fd2")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -20249,7 +19895,7 @@
 			(uuid "10000000-0000-0000-0000-000000000012")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20260,7 +19906,7 @@
 			(uuid "10000000-0000-0000-0000-000000000021")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20271,7 +19917,7 @@
 			(uuid "10000000-0000-0000-0000-000000000020")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20282,7 +19928,7 @@
 			(uuid "10000000-0000-0000-0000-000000000023")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20358,7 +20004,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20373,12 +20019,6 @@
 		(path "/00000000-0000-0000-0000-0000604f7ffb")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -20582,7 +20222,7 @@
 			(uuid "7ee2565b-07a4-4c40-89b3-0907aae5f1d6")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20593,7 +20233,7 @@
 			(uuid "3730112c-a4e9-4ea8-81dc-84f30d97b581")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20604,7 +20244,7 @@
 			(uuid "7ccfa093-4dca-4c9c-84e2-58637529d23a")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20615,7 +20255,7 @@
 			(uuid "7dfa7d3d-97dd-4bdb-824a-defa69c0f337")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20691,7 +20331,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20706,12 +20346,6 @@
 		(path "/00000000-0000-0000-0000-000000000171")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -20915,7 +20549,7 @@
 			(uuid "7d67d397-f9db-416c-ab74-f481c1fea361")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20926,7 +20560,7 @@
 			(uuid "6bbae033-ef39-45fc-9e81-597ebc06d857")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20937,18 +20571,7 @@
 			(uuid "729eaeeb-60b0-41fc-995b-294b2f1ffc3f")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(D_2-A)")
-			(pinfunction "ROW_2")
-			(pintype "passive")
-			(uuid "ac3784db-afb9-4471-8103-156bc5bea778")
-		)
-		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -20957,6 +20580,17 @@
 			(pinfunction "ROW_2")
 			(pintype "passive")
 			(uuid "a30f1115-4609-466e-aa5a-2412a5f76261")
+		)
+		(pad "2" thru_hole circle
+			(at 4.4 -4.7 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(D_2-A)")
+			(pinfunction "ROW_2")
+			(pintype "passive")
+			(uuid "ac3784db-afb9-4471-8103-156bc5bea778")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/footprints/hybrid_switches.pretty/CherryMX-Switch.step"
@@ -21024,7 +20658,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21039,12 +20673,6 @@
 		(path "/00000000-0000-0000-0000-0000694525cd")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -21248,7 +20876,7 @@
 			(uuid "f67e9394-b537-47bb-b348-806f38cea8eb")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -21259,7 +20887,7 @@
 			(uuid "f2516106-a69d-49d0-abfb-bfd79f37dea6")
 		)
 		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -2.6 -5.75 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -21270,7 +20898,7 @@
 			(uuid "14221b44-5b19-402d-a5c9-6e7b990064c6")
 		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -21281,7 +20909,7 @@
 			(uuid "37128bbb-52a2-4477-9218-6b24fc5314d0")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -21357,7 +20985,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "MX + KS-33 hybrid THT switch with stab cutouts"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21372,12 +21000,6 @@
 		(path "/00000000-0000-0000-0000-0000604f8008")
 		(sheetname "/")
 		(sheetfile "umiko.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -21654,18 +21276,7 @@
 			(uuid "0109ddbb-0367-468b-8c47-6b759660fef9")
 		)
 		(pad "1" thru_hole circle
-			(at 2.6 -5.75 180)
-			(size 2.5 2.5)
-			(drill 1.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "col1_L")
-			(pinfunction "COL_1")
-			(pintype "passive")
-			(uuid "6583bb62-f314-4117-9773-f2a56acb8d4c")
-		)
-		(pad "1" thru_hole circle
-			(at 3.81 -2.54 180)
+			(at -3.81 -2.54 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -21675,8 +21286,19 @@
 			(pintype "passive")
 			(uuid "f26589c7-c1e0-446a-b8d1-0ff22e953fdc")
 		)
+		(pad "1" thru_hole circle
+			(at -2.6 -5.75 180)
+			(size 2.5 2.5)
+			(drill 1.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "col1_L")
+			(pinfunction "COL_1")
+			(pintype "passive")
+			(uuid "6583bb62-f314-4117-9773-f2a56acb8d4c")
+		)
 		(pad "2" thru_hole circle
-			(at -4.4 -4.7 180)
+			(at 2.54 -5.08 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -21687,7 +21309,7 @@
 			(uuid "8e66d25a-8ead-4e80-9f59-ba48cfcb1672")
 		)
 		(pad "2" thru_hole circle
-			(at -2.54 -5.08 180)
+			(at 4.4 -4.7 180)
 			(size 2.5 2.5)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -26898,7 +26520,7 @@
 			(uuid "8e3d12b4-daaf-4298-a22b-be6066fa084d")
 		)
 		(embedded_fonts no)
-						(model "${KIPRJMOD}/3d/LS011B7DH03_LCD.step"
+		(model "${KIPRJMOD}/3d/LS011B7DH03_LCD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26920,8 +26542,6 @@
 				(xyz 0 0 0)
 			)
 		)
-
-
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -124042,6 +123662,14 @@
 		(uuid "0018d7e3-a6dc-49f0-a3fc-e4de9a22b43c")
 	)
 	(segment
+		(start 206.6245 49.47)
+		(end 207.8345 48.26)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col0_R")
+		(uuid "0bbda43f-e7cf-4b9e-8b72-29f1403977f9")
+	)
+	(segment
 		(start 187.82475 58.98225)
 		(end 196.387 50.42)
 		(width 0.2)
@@ -124202,6 +123830,14 @@
 		(uuid "7cafc1e8-9b84-453c-85d4-92b98433e559")
 	)
 	(segment
+		(start 203.072 88.36)
+		(end 201.862 89.57)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col0_R")
+		(uuid "7f446b68-27e7-447d-914b-9e1784730084")
+	)
+	(segment
 		(start 217.54975 116.745)
 		(end 217.54975 122.095)
 		(width 0.2)
@@ -124216,6 +123852,14 @@
 		(layer "B.Cu")
 		(net "col0_R")
 		(uuid "89834d9d-6faa-4e46-8ab2-a58c37e5ab44")
+	)
+	(segment
+		(start 206.6245 51.47)
+		(end 206.6245 49.47)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col0_R")
+		(uuid "8e3e5ee7-c94c-4f28-9dbc-09646e475152")
 	)
 	(segment
 		(start 198.0545 50.42)
@@ -124256,6 +123900,14 @@
 		(layer "B.Cu")
 		(net "col0_R")
 		(uuid "a7a1ec9a-a897-4347-893b-5f86820c36ec")
+	)
+	(segment
+		(start 203.072 86.36)
+		(end 203.072 88.36)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col0_R")
+		(uuid "b5b8e14d-23fc-4404-a074-bdee9bc84a2d")
 	)
 	(segment
 		(start 212.67975 114.82)
@@ -124354,12 +124006,28 @@
 		(uuid "074573e8-7e67-4215-91c9-2c9dda98c855")
 	)
 	(segment
+		(start 225.6745 49.47)
+		(end 226.8845 48.26)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col1_R")
+		(uuid "0a0be366-cb94-453b-aa33-ed672d5cc76b")
+	)
+	(segment
 		(start 222.98975 105.41)
 		(end 224.027 105.41)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "col1_R")
 		(uuid "0f6aa7cc-b3d9-43ee-ac36-37b53fd421b7")
+	)
+	(segment
+		(start 225.6745 51.47)
+		(end 225.6745 49.47)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col1_R")
+		(uuid "237106f1-2a1b-4d50-bb1c-6d4ed4953374")
 	)
 	(segment
 		(start 220.4745 51.47)
@@ -124392,6 +124060,14 @@
 		(layer "B.Cu")
 		(net "col1_R")
 		(uuid "42c73003-5ca8-461d-953e-5d970537d858")
+	)
+	(segment
+		(start 220.912 89.57)
+		(end 220.912 87.57)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col1_R")
+		(uuid "6032bdec-c9fa-4907-8903-7f4ab052a0a5")
 	)
 	(segment
 		(start 220.19975 96.945)
@@ -124520,6 +124196,14 @@
 		(layer "B.Cu")
 		(net "col1_R")
 		(uuid "f48d12e0-a04a-4c07-814b-60b58cfb63fe")
+	)
+	(segment
+		(start 220.912 87.57)
+		(end 222.122 86.36)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col1_R")
+		(uuid "fd7fc8fe-a4d1-4434-90f5-12bef7842e43")
 	)
 	(segment
 		(start 204.49975 110.37)
@@ -124696,6 +124380,14 @@
 		(layer "B.Cu")
 		(net "col6_R")
 		(uuid "0f722615-945d-4dc8-91b1-c493e96e918d")
+	)
+	(segment
+		(start 328.06825 87.57)
+		(end 329.27825 86.36)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col6_R")
+		(uuid "121f7b6c-6a73-4f37-9e64-4c2f6034a400")
 	)
 	(segment
 		(start 300.05059 129.12)
@@ -124936,6 +124628,14 @@
 		(layer "B.Cu")
 		(net "col6_R")
 		(uuid "d1154ac3-a3cd-4339-9247-0e53ee6e4f41")
+	)
+	(segment
+		(start 328.06825 89.57)
+		(end 328.06825 87.57)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col6_R")
+		(uuid "d17359ec-6280-4c35-a424-03793782579b")
 	)
 	(segment
 		(start 198.97475 108.37)
@@ -125194,6 +124894,14 @@
 		(uuid "90213cbd-6461-407c-96f1-574f2e3e7e33")
 	)
 	(segment
+		(start 259.012 89.57)
+		(end 259.012 87.57)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col3_R")
+		(uuid "9025de84-302e-49f6-8a73-663ada40c746")
+	)
+	(segment
 		(start 244.67475 65.845)
 		(end 246.13975 67.31)
 		(width 0.2)
@@ -125216,6 +124924,14 @@
 		(layer "B.Cu")
 		(net "col3_R")
 		(uuid "adfad1ee-701d-4f9d-aeee-7c54dda01286")
+	)
+	(segment
+		(start 259.012 87.57)
+		(end 260.222 86.36)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col3_R")
+		(uuid "b28ed87a-aa51-4046-89d5-b6120c1f89a1")
 	)
 	(segment
 		(start 248.7745 78.56975)
@@ -125272,6 +124988,22 @@
 		(layer "B.Cu")
 		(net "col3_R")
 		(uuid "eed3eadc-677f-4aae-9cee-1e28d3111ad7")
+	)
+	(segment
+		(start 263.7745 51.47)
+		(end 263.7745 49.47)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col3_R")
+		(uuid "f7d2177b-6697-475d-8d76-f96f71fb9a6f")
+	)
+	(segment
+		(start 263.7745 49.47)
+		(end 264.9845 48.26)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col3_R")
+		(uuid "f914e811-7585-47ee-9f45-006e68b70b31")
 	)
 	(segment
 		(start 259.74575 126.46)
@@ -125466,6 +125198,14 @@
 		(uuid "1bcb6bbb-cc09-4ac2-8177-6fe93798bf1a")
 	)
 	(segment
+		(start 278.062 87.57)
+		(end 279.272 86.36)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col4_R")
+		(uuid "1ede4d1a-e895-4960-8004-ae47f1159249")
+	)
+	(segment
 		(start 221.83014 128.695)
 		(end 200.72475 128.695)
 		(width 0.2)
@@ -125504,6 +125244,14 @@
 		(layer "B.Cu")
 		(net "col4_R")
 		(uuid "4ff5c56b-415a-4875-ad41-e1ce18698bf5")
+	)
+	(segment
+		(start 282.8245 49.47)
+		(end 284.0345 48.26)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col4_R")
+		(uuid "50a1f1af-5f9a-44a4-a087-e848f40a6cb7")
 	)
 	(segment
 		(start 281.177 105.41)
@@ -125554,12 +125302,28 @@
 		(uuid "60cc2406-de15-4104-b735-c543a0d305ec")
 	)
 	(segment
+		(start 278.062 89.57)
+		(end 278.062 87.57)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col4_R")
+		(uuid "656df784-1245-4c95-9665-4a9fd952008d")
+	)
+	(segment
 		(start 198.84975 107.37)
 		(end 198.84975 107.360894)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "col4_R")
 		(uuid "6a1b9e5c-b50e-4976-a882-aca529d957c9")
+	)
+	(segment
+		(start 282.8245 51.47)
+		(end 282.8245 49.47)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col4_R")
+		(uuid "7798e1b7-08c1-49d4-ba06-ba9c32d5f6ab")
 	)
 	(segment
 		(start 283.55825 124.46)
@@ -125866,12 +125630,36 @@
 		(uuid "57358fad-bb34-4c2d-856b-e9ef376aaef1")
 	)
 	(segment
+		(start 244.7245 49.47)
+		(end 245.9345 48.26)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col2_R")
+		(uuid "5dca3b45-6744-4376-98be-92d3f91153dc")
+	)
+	(segment
+		(start 239.962 89.57)
+		(end 239.962 87.57)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col2_R")
+		(uuid "65187f35-12ee-43ee-b8ca-c4eb8e98469f")
+	)
+	(segment
 		(start 225.64975 64.97)
 		(end 227.98975 67.31)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "col2_R")
 		(uuid "7124b6d6-eb0d-4ef5-8a44-dff1b8cfae7d")
+	)
+	(segment
+		(start 244.7245 51.47)
+		(end 244.7245 49.47)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col2_R")
+		(uuid "7440621f-75c9-477f-8b3f-1a6a4d460861")
 	)
 	(segment
 		(start 228.7895 69.31)
@@ -125928,6 +125716,14 @@
 		(layer "B.Cu")
 		(net "col2_R")
 		(uuid "c15b02a5-bd08-406c-87f8-3719f36bb80c")
+	)
+	(segment
+		(start 239.962 87.57)
+		(end 241.172 86.36)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col2_R")
+		(uuid "c64cc4fd-2110-4eb3-a65c-a46c5a0d4308")
 	)
 	(segment
 		(start 237.42475 92.23275)
@@ -126290,6 +126086,14 @@
 		(uuid "0dbc9864-c037-4678-aa25-682b0ebf6159")
 	)
 	(segment
+		(start 301.8745 49.47)
+		(end 303.0845 48.26)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col5_R")
+		(uuid "2d4818a6-030d-4250-aedc-37c0070aa00c")
+	)
+	(segment
 		(start 296.6745 51.47)
 		(end 290.587 51.47)
 		(width 0.2)
@@ -126312,6 +126116,22 @@
 		(layer "B.Cu")
 		(net "col5_R")
 		(uuid "5c1e7439-2b08-4223-9bc1-2985450dd2eb")
+	)
+	(segment
+		(start 301.8745 51.47)
+		(end 301.8745 49.47)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col5_R")
+		(uuid "66f27602-2c6f-4b14-af77-52a947efd0f9")
+	)
+	(segment
+		(start 297.112 87.57)
+		(end 298.322 86.36)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col5_R")
+		(uuid "6e712fcc-4306-4e81-b5b9-9c2604193e0e")
 	)
 	(segment
 		(start 290.587 51.47)
@@ -126408,6 +126228,14 @@
 		(layer "B.Cu")
 		(net "col5_R")
 		(uuid "df5c0702-fa84-4030-9690-3179f0d11e8d")
+	)
+	(segment
+		(start 297.112 89.57)
+		(end 297.112 87.57)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col5_R")
+		(uuid "f9d3bc52-c00e-4eee-9a79-3559bc8f52fb")
 	)
 	(segment
 		(start 249.499014 95.545)
@@ -126714,6 +126542,14 @@
 		(uuid "a88e45a4-f34d-4dc2-8aa1-6bb61ca1ace2")
 	)
 	(segment
+		(start 330.4495 49.47)
+		(end 331.6595 48.26)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col7_R")
+		(uuid "00f5b24e-f834-462c-9993-04e5c94360ae")
+	)
+	(segment
 		(start 306.907264 129.76775)
 		(end 315.37075 129.76775)
 		(width 0.2)
@@ -126786,14 +126622,6 @@
 		(uuid "3a158ac7-1f6a-49d0-9cfe-45a1c53f423f")
 	)
 	(segment
-		(start 324.0395 48.26)
-		(end 324.0395 50.26)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "col7_R")
-		(uuid "3ab973b8-44de-4348-a02e-236121072daa")
-	)
-	(segment
 		(start 284.599854 129.42)
 		(end 289.374646 129.42)
 		(width 0.2)
@@ -126808,14 +126636,6 @@
 		(layer "B.Cu")
 		(net "col7_R")
 		(uuid "3b5807f9-c975-4a0b-a217-31de3d719bb1")
-	)
-	(segment
-		(start 324.0395 50.26)
-		(end 325.2495 51.47)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "col7_R")
-		(uuid "3d0a22fc-4e2f-48fb-ac19-f079f952a4cc")
 	)
 	(segment
 		(start 189.22475 115.595)
@@ -126882,6 +126702,14 @@
 		(uuid "64fdef2e-d8d7-4f1d-ad44-4371379ecfae")
 	)
 	(segment
+		(start 335.212 70.52)
+		(end 335.212 68.52)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col7_R")
+		(uuid "6e1e8222-8784-4827-bc48-5ae95fd89904")
+	)
+	(segment
 		(start 283.949854 130.07)
 		(end 284.599854 129.42)
 		(width 0.2)
@@ -126936,6 +126764,14 @@
 		(layer "B.Cu")
 		(net "col7_R")
 		(uuid "894b99d1-36f1-4f9d-8b9a-8d6b657dd34f")
+	)
+	(segment
+		(start 330.4495 51.47)
+		(end 330.4495 49.47)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col7_R")
+		(uuid "920aedd0-af87-4896-80c1-be5580744fd7")
 	)
 	(segment
 		(start 222.006612 129.72)
@@ -127032,14 +126868,6 @@
 		(layer "B.Cu")
 		(net "col7_R")
 		(uuid "bfa59b7b-09e1-4e96-9c03-7164bc0fd03f")
-	)
-	(segment
-		(start 325.2495 64.61975)
-		(end 328.17475 67.545)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "col7_R")
-		(uuid "bfd46679-2f40-4537-ae0e-b93e8564f2f6")
 	)
 	(segment
 		(start 304.695646 129.341)
@@ -127154,20 +126982,20 @@
 		(uuid "f797519c-1148-4c4e-aa66-0182b07c5ef3")
 	)
 	(segment
+		(start 335.212 68.52)
+		(end 336.422 67.31)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "col7_R")
+		(uuid "f82b5a53-4a93-4060-b529-2ff2cf5e682e")
+	)
+	(segment
 		(start 290.024646 130.07)
 		(end 299.524854 130.07)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "col7_R")
 		(uuid "fa68de32-3f58-4064-9ff6-4e1d4098feb4")
-	)
-	(segment
-		(start 325.2495 51.47)
-		(end 325.2495 64.61975)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "col7_R")
-		(uuid "fc0f5dd0-a819-4bf6-bf1a-796f41fe8a45")
 	)
 	(segment
 		(start 190.24975 105.687053)
@@ -127314,12 +127142,44 @@
 		(uuid "01212887-8745-47e7-927d-2b29d5143c19")
 	)
 	(segment
+		(start 324.0395 48.26)
+		(end 324.0395 50.26)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(D_61-A)")
+		(uuid "3ab973b8-44de-4348-a02e-236121072daa")
+	)
+	(segment
+		(start 324.0395 50.26)
+		(end 325.2495 51.47)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(D_61-A)")
+		(uuid "3d0a22fc-4e2f-48fb-ac19-f079f952a4cc")
+	)
+	(segment
 		(start 332.2495 50.42)
 		(end 332.80925 50.42)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "Net-(D_61-A)")
 		(uuid "4252a3a6-9707-4c50-96c1-ed320ab50afa")
+	)
+	(segment
+		(start 325.2495 64.61975)
+		(end 328.17475 67.545)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(D_61-A)")
+		(uuid "bfd46679-2f40-4537-ae0e-b93e8564f2f6")
+	)
+	(segment
+		(start 325.2495 51.47)
+		(end 325.2495 64.61975)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(D_61-A)")
+		(uuid "fc0f5dd0-a819-4bf6-bf1a-796f41fe8a45")
 	)
 	(segment
 		(start 157.43225 91.0775)
@@ -127386,6 +127246,14 @@
 		(uuid "20ddc817-60c8-4787-a55a-e6ce425abd8d")
 	)
 	(segment
+		(start 137.565045 49.463)
+		(end 138.775045 48.253)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col5_L")
+		(uuid "27709b45-2dbd-4120-864f-a519eee99467")
+	)
+	(segment
 		(start 126.392545 88.353)
 		(end 127.602545 89.563)
 		(width 0.2)
@@ -127426,6 +127294,14 @@
 		(uuid "584e1f74-f2fd-497b-a503-55c0ed03e934")
 	)
 	(segment
+		(start 128.040045 70.513)
+		(end 128.040045 68.513)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col5_L")
+		(uuid "59899d54-31b2-4228-96b6-ffbba95028cf")
+	)
+	(segment
 		(start 122.565045 90.985295)
 		(end 123.99975 92.42)
 		(width 0.2)
@@ -127464,6 +127340,14 @@
 		(layer "B.Cu")
 		(net "col5_L")
 		(uuid "7f52a92d-f4b6-443a-86ad-f446c3e11b88")
+	)
+	(segment
+		(start 137.565045 51.463)
+		(end 137.565045 49.463)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col5_L")
+		(uuid "92f5ec8b-4125-416d-9b10-6187c61157c7")
 	)
 	(segment
 		(start 127.602545 91.167205)
@@ -127512,6 +127396,14 @@
 		(layer "B.Cu")
 		(net "col5_L")
 		(uuid "ce2d1f4a-1fbd-4369-9b58-1f726f7980de")
+	)
+	(segment
+		(start 128.040045 68.513)
+		(end 129.250045 67.303)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col5_L")
+		(uuid "e3e7073a-9df3-4883-a720-1dcb5ad4fb7c")
 	)
 	(segment
 		(start 132.365045 51.463)
@@ -127694,6 +127586,30 @@
 		(uuid "4d9e12af-be88-46bd-88c1-6c86b7d6cb96")
 	)
 	(segment
+		(start 108.990045 68.513)
+		(end 110.200045 67.303)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col4_L")
+		(uuid "5416fc71-ecea-425b-b369-9806a123448a")
+	)
+	(segment
+		(start 108.990045 70.513)
+		(end 108.990045 68.513)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col4_L")
+		(uuid "563ca455-9c34-4b08-bbbd-fc79b1a06737")
+	)
+	(segment
+		(start 118.515045 51.463)
+		(end 118.515045 49.463)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col4_L")
+		(uuid "5cf8089e-bfd8-45b2-8a35-631bf82bbe63")
+	)
+	(segment
 		(start 113.315045 51.463)
 		(end 112.46084 52.317205)
 		(width 0.2)
@@ -127748,6 +127664,14 @@
 		(layer "B.Cu")
 		(net "col4_L")
 		(uuid "83b6745e-35ca-4751-82da-b676256bbf05")
+	)
+	(segment
+		(start 118.515045 49.463)
+		(end 119.725045 48.253)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col4_L")
+		(uuid "90c11526-a117-44a2-a227-dce7598103b2")
 	)
 	(segment
 		(start 113.040045 103.260295)
@@ -128058,6 +127982,14 @@
 		(uuid "808b7ab7-440f-44f9-ae5b-3dd8fc96a320")
 	)
 	(segment
+		(start 80.415045 49.463)
+		(end 81.625045 48.253)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col2_L")
+		(uuid "887724f5-7db4-40c2-bd15-3523de042d4b")
+	)
+	(segment
 		(start 65.690045 70.513)
 		(end 65.690045 74.654705)
 		(width 0.2)
@@ -128136,6 +128068,14 @@
 		(layer "B.Cu")
 		(net "col2_L")
 		(uuid "ee56531d-48e6-4deb-8738-f2e6c88d8c3d")
+	)
+	(segment
+		(start 80.415045 51.463)
+		(end 80.415045 49.463)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col2_L")
+		(uuid "eef9197f-12c3-40a8-b22d-a3adfed5d320")
 	)
 	(segment
 		(start 70.452545 89.563)
@@ -128284,6 +128224,14 @@
 		(uuid "16ebe696-11c0-4c2f-a042-47fd01a9dd85")
 	)
 	(segment
+		(start 99.465045 49.463)
+		(end 100.675045 48.253)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col3_L")
+		(uuid "36a43e73-791d-4d30-adc2-10bbc8a9133a")
+	)
+	(segment
 		(start 95.817545 105.403)
 		(end 93.990045 103.5755)
 		(width 0.2)
@@ -128346,6 +128294,14 @@
 		(layer "B.Cu")
 		(net "col3_L")
 		(uuid "7877e3fb-2a08-47f3-8b26-ad14e079d6d4")
+	)
+	(segment
+		(start 99.465045 51.463)
+		(end 99.465045 49.463)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col3_L")
+		(uuid "7e0eac6b-737c-4005-942a-62d55ad248e4")
 	)
 	(segment
 		(start 93.055045 48.253)
@@ -128646,6 +128602,14 @@
 		(uuid "2d1a56c5-9768-4c98-a5ab-1f0819470c34")
 	)
 	(segment
+		(start 156.615045 51.463)
+		(end 156.615045 49.463)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col6_L")
+		(uuid "2f7e9406-7961-413e-8871-25256e63a0fd")
+	)
+	(segment
 		(start 151.140045 96.660295)
 		(end 151.140045 103.679705)
 		(width 0.2)
@@ -128678,12 +128642,28 @@
 		(uuid "57c6ab1d-16ee-4b72-81b8-d222623857d8")
 	)
 	(segment
+		(start 156.615045 49.463)
+		(end 157.825045 48.253)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col6_L")
+		(uuid "5aa601bd-a7e9-4a2b-ac4b-ff7a487f98cd")
+	)
+	(segment
 		(start 143.061295 124.453)
 		(end 141.38275 124.453)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "col6_L")
 		(uuid "61d860d9-3f90-4a24-a4cb-8bd30efba9b0")
+	)
+	(segment
+		(start 147.090045 70.513)
+		(end 147.090045 68.513)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col6_L")
+		(uuid "632b4fee-00e6-462e-9879-9542e48de46a")
 	)
 	(segment
 		(start 146.652545 89.563)
@@ -128894,6 +128874,14 @@
 		(uuid "e4b78b5e-6799-4385-a3bd-4a427349f5df")
 	)
 	(segment
+		(start 147.090045 68.513)
+		(end 148.300045 67.303)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col6_L")
+		(uuid "f0402c5e-8815-44fb-abfc-0ebdacbe7d99")
+	)
+	(segment
 		(start 151.13375 103.695)
 		(end 152.84175 105.403)
 		(width 0.2)
@@ -129050,6 +129038,14 @@
 		(uuid "11c4ec4a-0c22-42d2-a2db-7d18da1c6b5f")
 	)
 	(segment
+		(start 61.365045 51.463)
+		(end 61.365045 49.463)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col1_L")
+		(uuid "35499676-95f6-4b2e-b509-99245b5af4ce")
+	)
+	(segment
 		(start 54.955045 50.253)
 		(end 56.165045 51.463)
 		(width 0.2)
@@ -129136,6 +129132,14 @@
 		(layer "B.Cu")
 		(net "col1_L")
 		(uuid "afa72f29-c06a-4620-9433-930c59a528d1")
+	)
+	(segment
+		(start 61.365045 49.463)
+		(end 62.575045 48.253)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col1_L")
+		(uuid "b25640aa-6c10-41c5-a87b-5e395e00a778")
 	)
 	(segment
 		(start 57.94975 57.295)
@@ -129578,12 +129582,20 @@
 		(uuid "00fc6c24-f479-4102-9ada-e94e7b65da65")
 	)
 	(segment
-		(start 40.667545 67.303)
-		(end 40.667545 69.303)
+		(start 47.077545 70.513)
+		(end 47.077545 68.513)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "col0_L")
-		(uuid "12f00c22-88e0-4748-8f1a-d8a987be5943")
+		(uuid "02bc880c-70e6-4d1c-8556-af2a9c49096e")
+	)
+	(segment
+		(start 47.077545 68.513)
+		(end 48.287545 67.303)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col0_L")
+		(uuid "23c8db50-4732-4adf-9bd7-66ce70c960f3")
 	)
 	(segment
 		(start 43.048795 88.353)
@@ -129650,6 +129662,14 @@
 		(uuid "66f71606-3793-4ff6-aba6-89bc62a2d594")
 	)
 	(segment
+		(start 42.315045 51.463)
+		(end 42.315045 49.463)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "col0_L")
+		(uuid "7b59c204-84b9-4e4e-bde5-2e7830c52462")
+	)
+	(segment
 		(start 38.286295 124.453)
 		(end 38.286295 126.453)
 		(width 0.2)
@@ -129666,28 +129686,12 @@
 		(uuid "8bfb26ad-f9e8-4cdd-b259-80eaaf1a8266")
 	)
 	(segment
-		(start 37.115045 51.463)
-		(end 38.00975 52.357705)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "col0_L")
-		(uuid "a952e200-125e-411b-bcc3-d43b6c054036")
-	)
-	(segment
 		(start 37.818227 124.453)
 		(end 38.286295 124.453)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "col0_L")
 		(uuid "b9f43556-2024-48a6-9153-ceba24683026")
-	)
-	(segment
-		(start 41.877545 70.513)
-		(end 41.877545 72.29491)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "col0_L")
-		(uuid "cefc1734-66f8-4508-ae43-37140c29722b")
 	)
 	(segment
 		(start 39.72475 83.689545)
@@ -129730,28 +129734,12 @@
 		(uuid "eac3945b-4128-4532-bb96-741c5c666cdc")
 	)
 	(segment
-		(start 35.905045 50.253)
-		(end 37.115045 51.463)
+		(start 42.315045 49.463)
+		(end 43.525045 48.253)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "col0_L")
-		(uuid "f4279765-34dd-4f47-b59d-90981d3e59a8")
-	)
-	(segment
-		(start 40.667545 69.303)
-		(end 41.877545 70.513)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "col0_L")
-		(uuid "f4c8a3e2-bae2-476a-8de5-d6af3f734e64")
-	)
-	(segment
-		(start 35.905045 48.253)
-		(end 35.905045 50.253)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "col0_L")
-		(uuid "fa2033d7-7992-44cb-9b57-b103fc361703")
+		(uuid "f34f346c-2c91-4b9a-bc71-b4f11e981607")
 	)
 	(segment
 		(start 42.430205 86.395)
@@ -129762,28 +129750,28 @@
 		(uuid "fe863aae-62a5-4e14-9cb9-c29c589e2d61")
 	)
 	(segment
-		(start 153.07475 72.32)
-		(end 42.99975 72.32)
-		(width 0.2)
-		(layer "In2.Cu")
-		(net "col0_L")
-		(uuid "0f623a89-9858-4dd1-9fa2-2092e2ceccae")
-	)
-	(segment
-		(start 42.99975 72.32)
-		(end 42.09975 71.42)
-		(width 0.2)
-		(layer "In2.Cu")
-		(net "col0_L")
-		(uuid "429429c4-bf7a-470c-a2d3-4083ce560a88")
-	)
-	(segment
 		(start 153.94975 71.445)
 		(end 153.07475 72.32)
 		(width 0.2)
 		(layer "In2.Cu")
 		(net "col0_L")
-		(uuid "c417de9c-1e22-4b71-874f-f5aac722d2b4")
+		(uuid "2b6b2414-49cc-4446-81e1-9ad0206f2c86")
+	)
+	(segment
+		(start 48.884545 72.32)
+		(end 47.077545 70.513)
+		(width 0.2)
+		(layer "In2.Cu")
+		(net "col0_L")
+		(uuid "542cbd54-9f8b-485b-84eb-afea16fa043c")
+	)
+	(segment
+		(start 153.07475 72.32)
+		(end 48.884545 72.32)
+		(width 0.2)
+		(layer "In2.Cu")
+		(net "col0_L")
+		(uuid "f4c25768-7e69-4c40-b8bf-22fba3823b2a")
 	)
 	(segment
 		(start 47.476785 125.63251)
@@ -129962,20 +129950,20 @@
 		(uuid "312efe8c-a225-4d5c-abf0-fcedda515aba")
 	)
 	(segment
-		(start 44.115045 50.413)
-		(end 45.06364 49.464405)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "Net-(D_1-A)")
-		(uuid "3c20a68b-060b-43fd-b71b-88a0e2387020")
-	)
-	(segment
 		(start 45.06364 49.464405)
 		(end 45.552545 49.464405)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "Net-(D_1-A)")
 		(uuid "98dcd45d-8ddf-48e5-b3a7-30d5861376e4")
+	)
+	(segment
+		(start 35.905045 50.253)
+		(end 37.115045 51.463)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(D_1-A)")
+		(uuid "f4279765-34dd-4f47-b59d-90981d3e59a8")
 	)
 	(segment
 		(start 54.67475 87.584545)
@@ -130024,6 +130012,14 @@
 		(layer "B.Cu")
 		(net "Net-(D_2-A)")
 		(uuid "a67cc692-3625-47a0-80c1-08b906cc7c1a")
+	)
+	(segment
+		(start 40.667545 69.303)
+		(end 41.877545 70.513)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(D_2-A)")
+		(uuid "f4c8a3e2-bae2-476a-8de5-d6af3f734e64")
 	)
 	(segment
 		(start 127.565045 107.563)
