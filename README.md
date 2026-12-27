@@ -387,6 +387,91 @@ U2/U10 use **LP5907SNX-3.3** (TI, XDFN-4, LCSC `C133572`, 250 mA) — a pin-comp
 
 **If a future rev needs 500 mA** (Bluetooth, bigger display, expansion headers): `TLV75533PDQNR` drops into the current footprint if JLC restocks; `TLV75533PDBVR` (SOT-23-5, LCSC `C404027`) is more reliably stocked but requires a footprint + symbol swap (5-pin: pad 5 = OUT, pad 4 = NR).
 
+## Switch Footprints: Mill-Max Sizing and Known MX Mirror Issue
+
+Status as of 2026-12-26: researched and documented, not yet applied to the KiCad
+footprints. The hybrid footprint lead holes are through-holes intended for
+Mill-Max 3305 pin receptacles (hot-swap) or direct soldering. They are not
+Kailh SMD socket footprints (those need 3.0mm pin clearance holes plus SMD pads).
+
+### Known issue: MX holes are X-mirrored in the current rev2 footprint
+
+Verified 2026-12-16 against the pushed rev2 files (all 7 library variants, all
+63 placed instances): the KS-33 holes are correct, but the MX holes are the
+X-mirror of the correct Cherry MX pattern, so no MX switch rotation fits.
+Centre hole (5.1mm) and locating posts (+/-5.08mm, 1.75mm) are correct for
+5-pin MX. The naive fix (mirror the MX holes back) shorts COL to ROW: a
+correctly oriented MX pin lands 0.67mm from a KS-33 pin of the opposite net.
+
+Two fix options, undecided:
+
+- **Option A, window north, merged hole:** renumber the MX pads and merge the
+  near-coincident pair into one shared hole at board-space (-2.57, 5.42).
+  LED window stays north so the per-key LED shines through in MX mode. Each
+  switch type's pin lands 0.34mm off the socket centre in the shared hole;
+  Mill-Max contact grip with an offset pin is unverified and needs a physical
+  test fit before committing.
+- **Option B, MX south-facing:** MX holes move to the south side, every hole
+  stays separate and Mill-Max sockets fit with room to spare. Cost: the LED
+  window faces south in MX mode, so the north per-key LED no longer shines
+  through the switch. KS-33 mode is unaffected. South-facing exists as an
+  option only because it is the one layout with no merged hole and no shorts;
+  if option A's test fit passes, B is moot.
+
+![Proposed hole sizing, options A and B](docs/images/umiko-should-have-holes.png)
+
+### Proposed hole sizing (apply with either fix option)
+
+| Feature | Proposed | Notes |
+|---|---|---|
+| Lead holes (all) | drill 1.55mm, pad 2.3mm round | finished-hole size; KiCad drill value |
+| Centre NPTH | 5.25mm | Gateron KS-33 2.0 recommendation (pole is 5.05mm) |
+| Locating post NPTH | 1.75mm at (+/-5.08, 0) | unchanged; MX 5-pin and GLP3 pattern |
+
+Evidence (researched 2026-12-26):
+
+- Mill-Max current datasheet: finished mounting hole at least 1.575mm for all
+  3305 lengths (body 1.473mm + 0.1mm clearance rule). Older datasheets said
+  1.50-1.524mm, which is where stale vendor numbers come from.
+  https://www.mill-max.com/products/new/mill-max-receptacles-makes-key-switch-hot-swapping-effortless
+- Practice runs tighter and works: Keebio drills 1.47mm with 2.25mm pads
+  library-wide, including their MX/Choc/KS-33 hybrid footprint, and ships it
+  on production boards. Open-source footprint libraries (ai03 MX_V2,
+  marbastlib, daprice, KiCad stock) consensus at 1.50-1.524mm drill,
+  2.2-2.3mm pad. No major library ships an explicit Mill-Max footprint; the
+  receptacle retrofits into standard MX holes.
+- 1.55mm sits between proven practice and the current datasheet. With
+  JLCPCB-class PTH tolerance (+0.13/-0.08mm) the finished hole lands
+  1.47-1.68mm: the low end equals Keebio's proven size, the high end is
+  still retained by the 1.956mm socket flange.
+- Socket choice: 3305-1-15-15-47-27-10-0 (gold, 3.30mm, Keebio's pick,
+  https://keeb.io/products/mill-max-hotswap-sockets) protrudes about 1.45mm
+  below a 1.6mm PCB, so check case clearance. 3305-0 (tin-shell version is
+  the common cheap buy) protrudes about 0.82mm and is deep enough for KS-33
+  pins. Skip the -2 length; nobody sells it as a keyboard standard.
+- Dominant installation failure is solder wicking into the socket cavity,
+  not hole size. Thin solder, small doses.
+
+![Switch hole pattern comparison: KS-33 2.0, Cherry MX, KS-33 3.0/GLP3, current Umiko hybrid](docs/images/switch-hole-pattern-comparison.png)
+
+### KS-33 3.0 / GLP3 note
+
+Gateron KS-33 Low Profile 3.0 (GLP3) does not share the 2.0 lead pattern; per
+the ymknlibs KiCad library its leads are MX-aligned and it adds 5-pin locating
+posts at +/-5.08mm, so the MX mirror fix above is also the GLP3 lead fix.
+Centre hole: the footprint's current 5.1mm already matches the GLP3 library
+footprint; the proposed 5.25mm also clears it. Housing outline, seating
+height, plate jaw height, and LED window position are unverified; no public
+Gateron dimensional drawing for 3.0 was found as of 2026-12-26. Needs a
+manufacturer drawing or a physical sample before claiming support.
+
+### Before fab
+
+- Caliper KS-33 2.0 pin length/width (no manufacturer text spec found).
+- Test coupon: 1.5 / 1.55 / 1.6mm holes with the chosen socket; merged-hole
+  offset-pin grip test if option A.
+- Case under-board clearance if using 3305-1.
+
 ## Stretch / Future Ideas
 
 * **Polyfuse upgrade to 2 A hold / 4 A trip** — the 127-LED chain draws far more than the current 750 mA SMD0805-075 (F1/F2) can sustain. At `RGB_MATRIX_MAXIMUM_BRIGHTNESS 150` and worst-case white, right-half (67 LEDs) draw is ~1.8 A. Replace F1/F2 with `MF-NSMF200-2` (Bourns, 2 A hold / 4 A trip, 1206 package, LCSC `C89656`) — schematic applied, PCB footprint pending. Requires ≥1.5 A USB-C source for full-brightness rev2 operation. See [Rev 2 TODO](docs/rev2-todo.md#polyfuse-upgrade-rev-2) for the full analysis.
