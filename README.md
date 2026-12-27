@@ -416,6 +416,17 @@ north so the per-key LED shines through in either mode.
 
 ![Hybrid footprint after flip fix, proposed hole sizing](docs/images/umiko-should-have-holes.png)
 
+![Umiko vs Keebio BFO-9000 hole layout](docs/images/umiko-vs-keebio-holes.png)
+
+One deliberate-looking difference: Keebio's KS-33 hole sits at 2.8mm where
+Gateron's drawing, ai03, marbastlib, and Umiko use 2.60mm. No rationale is
+recorded in their repo (single "Add stuff" commit, 2025-01-13), and the
+geometry does not force it; plausible reasons are a measured pin position or
+KS-27 compatibility. Umiko keeps the spec 2.60mm, verified physically with
+real switches. A 0.2mm offset is inside drill and Mill-Max socket clearance
+either way.
+
+
 ### Proposed hole sizing
 
 | Feature | Proposed | Notes |
