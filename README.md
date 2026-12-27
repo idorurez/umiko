@@ -63,7 +63,7 @@ Per-key LEDs | SK6812MINI-E (reverse mount) | 70+ | LCSC `C5149201` / AliExpress
 Underglow LEDs | SK6812SIDE-A 4020 side-view 4.0×2.0×1.5mm (thin 0.85mm variant same pads, e.g. Adafruit 4691) | 64 (30 left + 34 right) — order ~75 (15% spare) | OPSCO/Shenzhen Normand SK6812SIDE-A / SK68XX SIDE, Adafruit 4691 thin alt, Custom/Extended at JLC (no LCSC SIDE index found 2026-08-28), 5V 800kHz GRB, 4 pads 1mm pitch DIN/VDD/DOUT/GND left→right toward edge (+Y), **not** same as 5050 VSS/DIN/VDD/DOUT. See `footprints/SK6812-4020-SideView.pretty/` and `docs/rev2-4020-selection.md` for land pattern, rotation, and power notes
 Switch diodes | 1N4148W (SOD-123) | 70+ | LCSC `C81598` / Mouser. Footprint `onigaku:D3_SMD_v2` is SOD-123, **not** SOD-323
 Switches | Gateron KS-33 v2.0 low-profile **or** Cherry-MX-compatible | 63 (either type — hybrid footprint accepts both) | Keebio / Keychron / Gateron direct (hand-place; not from JLC stock)
-Hot-swap sockets | Match to switch choice (KS33 sockets for KS-33, MX sockets for MX) | 63 | Same source as switches
+Hot-swap sockets | Mill-Max 3305 pin receptacles (3305-1-15-15-47-27-10-0 gold, or 3305-0 tin-shell), 2 per switch | 126 | Keebio / Mouser / DigiKey (hand-place; not from JLC stock). See Mill-Max sizing section below
 Stabilizers | Kailh Choc V2 (2u for 2.25U, 2.75U, and 2U keys) | 2 sets | Choc V2 — **not** MX. Kailh has EOL'd this part — stock spares while retailers still have them. See [Stabilizers](#stabilizers) for the full story.
 0603 100 nF ceramic caps | CC0603KRX7R9BB104 (or equiv 0.1µF X7R) | 150+ (147 in schematic — one per LED plus MCU/IC bypass) | LCSC auto-matches — confirm prompt is benign
 0402 caps (LDO bypass) | varies (see schematic) | as schematic | LCSC `C1525` / `C15525` / `C52923` etc.
@@ -142,7 +142,7 @@ The inter-half USB-C is **not** a real USB port — it's just a convenient 4-con
 >
 > **✅ Reasonable to hand-solder** (these are already DNP'd for exactly this reason):
 > * **RGB LEDs (127, all hand-soldered)** — 63× per-key SK6812MINI-E (reverse-mount, light through PCB cutouts) + 64× underglow 4020 side-view (edge-mounted). Fragile and tedious but doable with flux and patience.
-> * **Hot-swap sockets (match to switch choice)** — pre-tin the pads, place, reflow one pad at a time. Straightforward.
+> * **Mill-Max 3305 receptacles (126, two per switch)** — through-hole, solder from the back; keep solder doses small so it does not wick into the socket cavity.
 > * **HRO TYPE-C-31-M-12 USB-C connectors** — larger through-hole shield legs + reflowable SMD data pads. Manageable with a chisel tip.
 >
 > **❌ Do NOT attempt to hand-solder** (unless you're a professional with a reflow / hotplate / hot-air station):
@@ -164,14 +164,14 @@ The inter-half USB-C is **not** a real USB port — it's just a convenient 4-con
 4. **Crystals** — fragile, place after the heavy soldering nearby is done
 5. **USB-C receptacles** (HRO TYPE-C-31-M-12) — SMD signal pads + 4 THT shield legs + 2 NPTH alignment pegs; body sits on top of the PCB. Can be reflowed or hand-soldered.
 6. **LEDs** — start with underglow (back side), then per-key (front side). Test as you solder.
-7. **Switch sockets** (Kailh / Gateron KS33 hot-swap) — last to give all-around access during earlier soldering
+7. **Mill-Max 3305 receptacles** — last to give all-around access during earlier soldering
 8. **Stabilizers** — clip in before testing switches
 9. **Switches** — plug in last, after firmware flash works
 
 ### Soldering Hints
 
 * For 0402 / 0603 SMD pads, **flux liberally** and keep your tip tinned with a fine bead of solder
-* For Kailh / KS-33 hot-swap sockets, **pre-tin both pads**, then place the socket and reheat one pad at a time while pressing down
+* For Mill-Max receptacles, use thin solder (0.5mm or less) and small doses; solder wicking into the socket cavity and fusing the switch in is the main installation failure
 * For RP2040's exposed thermal pad, **use the via stitching as a heat sink** — solder paste + hot air, or paste + skillet reflow
 
 ### LEDs
@@ -262,7 +262,7 @@ Outputs in `fab/`:
 **DNP list** (excluded from both BOM and CPL — hand-soldered later):
 
 * `YS-SK6812MINI-E` (127 total: 63 per-key + 64 underglow) — per-key are reverse-mount (not standard PnP); underglow OPSCO layout is 180° from our footprint. All hand-soldered.
-* `KEYSW` (63) — hot-swap sockets (match to switch choice: KS33 or MX), not in JLC's stock. Sourced from Keebio / Gateron / AliExpress.
+* `KEYSW` (63) — hybrid switch positions; Mill-Max 3305 receptacles (2 per switch) are hand-soldered, not in JLC's stock. Sourced from Keebio / Mouser / DigiKey.
 
 **LCSC overrides** (baked into the script for parts whose schematic symbols don't carry an LCSC field): matrix diode `D3_SMD_v2` → `C81598`, per-key + underglow LED `YS-SK6812MINI-E` → `C5149201`.
 
@@ -386,6 +386,97 @@ U2/U10 use **LP5907SNX-3.3** (TI, XDFN-4, LCSC `C133572`, 250 mA) — a pin-comp
 **250 mA is enough**: per-half 3.3 V load is ~150 mA peak (RP2040 ~50 mA + flash ~15 mA + OLED ~20 mA + LEDs/biases). Per-key RGB runs off VBUS 5 V, not this rail.
 
 **If a future rev needs 500 mA** (Bluetooth, bigger display, expansion headers): `TLV75533PDQNR` drops into the current footprint if JLC restocks; `TLV75533PDBVR` (SOT-23-5, LCSC `C404027`) is more reliably stocked but requires a footprint + symbol swap (5-pin: pad 5 = OUT, pad 4 = NR).
+
+## Switch Footprints: Mill-Max Sizing
+
+Status as of 2026-12-26: researched and documented, not yet applied to the KiCad
+footprints. The hybrid footprint lead holes are through-holes intended for
+Mill-Max 3305 pin receptacles (hot-swap) or direct soldering. They are not
+Kailh SMD socket footprints (those need 3.0mm pin clearance holes plus SMD pads).
+
+### Switch orientation: flip fix checked in 2026-12-19
+
+The hybrid footprint originally had both switch patterns X-mirrored (MX holes
+mirrored, KS-33 holes mirrored relative to the ai03/marbastlib convention).
+Resolved physically with real MX and KS-33 switches and checked in on rev2
+as commit e1aa2d67 ("Flip hybrid switch footprint pads 1/2; update PCB +
+assembly"). Current board-space hole positions, window north, all separate,
+no merged holes:
+
+- Pad 1: MX/GLP3 (3.81, 2.54), KS-33 (2.6, 5.75); same-net spacing 3.43mm.
+- Pad 2: MX/GLP3 (-2.54, 5.08), KS-33 (-4.4, 4.7); same-net spacing 1.90mm.
+- Centre hole 5.1mm as pushed (5.25mm proposed below), locating posts
+  +/-5.08mm, 1.75mm, correct for 5-pin MX/GLP3.
+
+Keebio's hybrid footprint (MX-Alps-Choc_V1V2_KS-33-1U-NoLED-Alt, as used on
+the BFO-9000) is the same convention with KS-33 rotated 180 degrees
+(window south, MX window north); overlapping same-net holes with one switch
+type populated is their established approach. Umiko keeps both windows
+north so the per-key LED shines through in either mode.
+
+![Hybrid footprint after flip fix, proposed hole sizing](docs/images/umiko-should-have-holes.png)
+
+![Umiko vs Keebio BFO-9000 hole layout](docs/images/umiko-vs-keebio-holes.png)
+
+One deliberate-looking difference: Keebio's KS-33 hole sits at 2.8mm where
+Gateron's drawing, ai03, marbastlib, and Umiko use 2.60mm. No rationale is
+recorded in their repo (single "Add stuff" commit, 2025-01-13), and the
+geometry does not force it; plausible reasons are a measured pin position or
+KS-27 compatibility. Umiko keeps the spec 2.60mm, verified physically with
+real switches. A 0.2mm offset is inside drill and Mill-Max socket clearance
+either way.
+
+
+### Proposed hole sizing
+
+| Feature | Proposed | Notes |
+|---|---|---|
+| Lead holes (all) | drill 1.55mm, pad 2.3mm round | finished-hole size; KiCad drill value |
+| Centre NPTH | 5.25mm | Gateron KS-33 2.0 recommendation (pole is 5.05mm) |
+| Locating post NPTH | 1.75mm at (+/-5.08, 0) | unchanged; MX 5-pin and GLP3 pattern |
+
+Evidence (researched 2026-12-26):
+
+- Mill-Max current datasheet: finished mounting hole at least 1.575mm for all
+  3305 lengths (body 1.473mm + 0.1mm clearance rule). Older datasheets said
+  1.50-1.524mm, which is where stale vendor numbers come from.
+  https://www.mill-max.com/products/new/mill-max-receptacles-makes-key-switch-hot-swapping-effortless
+- Practice runs tighter and works: Keebio drills 1.47mm with 2.25mm pads
+  library-wide, including their MX/Choc/KS-33 hybrid footprint, and ships it
+  on production boards. Open-source footprint libraries (ai03 MX_V2,
+  marbastlib, daprice, KiCad stock) consensus at 1.50-1.524mm drill,
+  2.2-2.3mm pad. No major library ships an explicit Mill-Max footprint; the
+  receptacle retrofits into standard MX holes.
+- 1.55mm sits between proven practice and the current datasheet. With
+  JLCPCB-class PTH tolerance (+0.13/-0.08mm) the finished hole lands
+  1.47-1.68mm: the low end equals Keebio's proven size, the high end is
+  still retained by the 1.956mm socket flange.
+- Socket choice: 3305-1-15-15-47-27-10-0 (gold, 3.30mm, Keebio's pick,
+  https://keeb.io/products/mill-max-hotswap-sockets) protrudes about 1.45mm
+  below a 1.6mm PCB, so check case clearance. 3305-0 (tin-shell version is
+  the common cheap buy) protrudes about 0.82mm and is deep enough for KS-33
+  pins. Skip the -2 length; nobody sells it as a keyboard standard.
+- Dominant installation failure is solder wicking into the socket cavity,
+  not hole size. Thin solder, small doses.
+
+![Switch hole pattern comparison: KS-33 2.0, Cherry MX, KS-33 3.0/GLP3, current Umiko hybrid](docs/images/switch-hole-pattern-comparison.png)
+
+### KS-33 3.0 / GLP3 note
+
+Gateron KS-33 Low Profile 3.0 (GLP3) does not share the 2.0 lead pattern; per
+the ymknlibs KiCad library its leads are MX-aligned and it adds 5-pin locating
+posts at +/-5.08mm, so the MX mirror fix above is also the GLP3 lead fix.
+Centre hole: the footprint's current 5.1mm already matches the GLP3 library
+footprint; the proposed 5.25mm also clears it. Housing outline, seating
+height, plate jaw height, and LED window position are unverified; no public
+Gateron dimensional drawing for 3.0 was found as of 2026-12-26. Needs a
+manufacturer drawing or a physical sample before claiming support.
+
+### Before fab
+
+- Caliper KS-33 2.0 pin length/width (no manufacturer text spec found).
+- Test coupon: 1.5 / 1.55 / 1.6mm holes with the chosen socket.
+- Case under-board clearance if using 3305-1.
 
 ## Stretch / Future Ideas
 
