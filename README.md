@@ -63,7 +63,7 @@ Per-key LEDs | SK6812MINI-E (reverse mount) | 70+ | LCSC `C5149201` / AliExpress
 Underglow LEDs | SK6812SIDE-A 4020 side-view 4.0×2.0×1.5mm (thin 0.85mm variant same pads, e.g. Adafruit 4691) | 64 (30 left + 34 right) — order ~75 (15% spare) | OPSCO/Shenzhen Normand SK6812SIDE-A / SK68XX SIDE, Adafruit 4691 thin alt, Custom/Extended at JLC (no LCSC SIDE index found 2026-08-28), 5V 800kHz GRB, 4 pads 1mm pitch DIN/VDD/DOUT/GND left→right toward edge (+Y), **not** same as 5050 VSS/DIN/VDD/DOUT. See `footprints/SK6812-4020-SideView.pretty/` and `docs/rev2-4020-selection.md` for land pattern, rotation, and power notes
 Switch diodes | 1N4148W (SOD-123) | 70+ | LCSC `C81598` / Mouser. Footprint `onigaku:D3_SMD_v2` is SOD-123, **not** SOD-323
 Switches | Gateron KS-33 v2.0 low-profile **or** Cherry-MX-compatible | 63 (either type — hybrid footprint accepts both) | Keebio / Keychron / Gateron direct (hand-place; not from JLC stock)
-Hot-swap sockets | Match to switch choice (KS33 sockets for KS-33, MX sockets for MX) | 63 | Same source as switches
+Hot-swap sockets | Mill-Max 3305 pin receptacles (3305-1-15-15-47-27-10-0 gold, or 3305-0 tin-shell), 2 per switch | 126 | Keebio / Mouser / DigiKey (hand-place; not from JLC stock). See Mill-Max sizing section below
 Stabilizers | Kailh Choc V2 (2u for 2.25U, 2.75U, and 2U keys) | 2 sets | Choc V2 — **not** MX. Kailh has EOL'd this part — stock spares while retailers still have them. See [Stabilizers](#stabilizers) for the full story.
 0603 100 nF ceramic caps | CC0603KRX7R9BB104 (or equiv 0.1µF X7R) | 150+ (147 in schematic — one per LED plus MCU/IC bypass) | LCSC auto-matches — confirm prompt is benign
 0402 caps (LDO bypass) | varies (see schematic) | as schematic | LCSC `C1525` / `C15525` / `C52923` etc.
@@ -142,7 +142,7 @@ The inter-half USB-C is **not** a real USB port — it's just a convenient 4-con
 >
 > **✅ Reasonable to hand-solder** (these are already DNP'd for exactly this reason):
 > * **RGB LEDs (127, all hand-soldered)** — 63× per-key SK6812MINI-E (reverse-mount, light through PCB cutouts) + 64× underglow 4020 side-view (edge-mounted). Fragile and tedious but doable with flux and patience.
-> * **Hot-swap sockets (match to switch choice)** — pre-tin the pads, place, reflow one pad at a time. Straightforward.
+> * **Mill-Max 3305 receptacles (126, two per switch)** — through-hole, solder from the back; keep solder doses small so it does not wick into the socket cavity.
 > * **HRO TYPE-C-31-M-12 USB-C connectors** — larger through-hole shield legs + reflowable SMD data pads. Manageable with a chisel tip.
 >
 > **❌ Do NOT attempt to hand-solder** (unless you're a professional with a reflow / hotplate / hot-air station):
@@ -164,14 +164,14 @@ The inter-half USB-C is **not** a real USB port — it's just a convenient 4-con
 4. **Crystals** — fragile, place after the heavy soldering nearby is done
 5. **USB-C receptacles** (HRO TYPE-C-31-M-12) — SMD signal pads + 4 THT shield legs + 2 NPTH alignment pegs; body sits on top of the PCB. Can be reflowed or hand-soldered.
 6. **LEDs** — start with underglow (back side), then per-key (front side). Test as you solder.
-7. **Switch sockets** (Kailh / Gateron KS33 hot-swap) — last to give all-around access during earlier soldering
+7. **Mill-Max 3305 receptacles** — last to give all-around access during earlier soldering
 8. **Stabilizers** — clip in before testing switches
 9. **Switches** — plug in last, after firmware flash works
 
 ### Soldering Hints
 
 * For 0402 / 0603 SMD pads, **flux liberally** and keep your tip tinned with a fine bead of solder
-* For Kailh / KS-33 hot-swap sockets, **pre-tin both pads**, then place the socket and reheat one pad at a time while pressing down
+* For Mill-Max receptacles, use thin solder (0.5mm or less) and small doses; solder wicking into the socket cavity and fusing the switch in is the main installation failure
 * For RP2040's exposed thermal pad, **use the via stitching as a heat sink** — solder paste + hot air, or paste + skillet reflow
 
 ### LEDs
@@ -262,7 +262,7 @@ Outputs in `fab/`:
 **DNP list** (excluded from both BOM and CPL — hand-soldered later):
 
 * `YS-SK6812MINI-E` (127 total: 63 per-key + 64 underglow) — per-key are reverse-mount (not standard PnP); underglow OPSCO layout is 180° from our footprint. All hand-soldered.
-* `KEYSW` (63) — hot-swap sockets (match to switch choice: KS33 or MX), not in JLC's stock. Sourced from Keebio / Gateron / AliExpress.
+* `KEYSW` (63) — hybrid switch positions; Mill-Max 3305 receptacles (2 per switch) are hand-soldered, not in JLC's stock. Sourced from Keebio / Mouser / DigiKey.
 
 **LCSC overrides** (baked into the script for parts whose schematic symbols don't carry an LCSC field): matrix diode `D3_SMD_v2` → `C81598`, per-key + underglow LED `YS-SK6812MINI-E` → `C5149201`.
 
@@ -403,20 +403,18 @@ Centre hole (5.1mm) and locating posts (+/-5.08mm, 1.75mm) are correct for
 5-pin MX. The naive fix (mirror the MX holes back) shorts COL to ROW: a
 correctly oriented MX pin lands 0.67mm from a KS-33 pin of the opposite net.
 
-Two fix options, undecided:
+Fix direction chosen 2026-12-26: **option A, window north, merged hole.**
+Renumber the MX pads and merge the near-coincident KS-33/MX pair into one
+shared hole at board-space (-2.57, 5.42). LED window stays north so the
+per-key LED shines through in MX mode. Each switch type's pin lands 0.34mm
+off the socket centre in the shared hole; judged fine at this spacing (any
+closer and one switch type would have to be chosen permanently). A coupon
+test fit is still on the before-fab checklist below as confirmation.
 
-- **Option A, window north, merged hole:** renumber the MX pads and merge the
-  near-coincident pair into one shared hole at board-space (-2.57, 5.42).
-  LED window stays north so the per-key LED shines through in MX mode. Each
-  switch type's pin lands 0.34mm off the socket centre in the shared hole;
-  Mill-Max contact grip with an offset pin is unverified and needs a physical
-  test fit before committing.
-- **Option B, MX south-facing:** MX holes move to the south side, every hole
-  stays separate and Mill-Max sockets fit with room to spare. Cost: the LED
-  window faces south in MX mode, so the north per-key LED no longer shines
-  through the switch. KS-33 mode is unaffected. South-facing exists as an
-  option only because it is the one layout with no merged hole and no shorts;
-  if option A's test fit passes, B is moot.
+The rejected alternative was south-facing MX (every hole separate, sockets
+fit with room to spare, but the LED window faces south in MX mode so the
+north per-key LED no longer shines through). It existed only as the one
+layout with no merged hole and no shorts; with option A chosen it is dropped.
 
 ![Proposed hole sizing, options A and B](docs/images/umiko-should-have-holes.png)
 
