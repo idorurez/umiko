@@ -387,40 +387,34 @@ U2/U10 use **LP5907SNX-3.3** (TI, XDFN-4, LCSC `C133572`, 250 mA) — a pin-comp
 
 **If a future rev needs 500 mA** (Bluetooth, bigger display, expansion headers): `TLV75533PDQNR` drops into the current footprint if JLC restocks; `TLV75533PDBVR` (SOT-23-5, LCSC `C404027`) is more reliably stocked but requires a footprint + symbol swap (5-pin: pad 5 = OUT, pad 4 = NR).
 
-## Switch Footprints: Mill-Max Sizing and Known MX Mirror Issue
+## Switch Footprints: Mill-Max Sizing
 
 Status as of 2026-12-26: researched and documented, not yet applied to the KiCad
 footprints. The hybrid footprint lead holes are through-holes intended for
 Mill-Max 3305 pin receptacles (hot-swap) or direct soldering. They are not
 Kailh SMD socket footprints (those need 3.0mm pin clearance holes plus SMD pads).
 
-### Known issue: MX holes are X-mirrored in the current rev2 footprint
+### Switch orientation: flip fix checked in 2026-12-19
 
-Verified 2026-12-16 against the pushed rev2 files (all 7 library variants, all
-63 placed instances): the KS-33 holes are correct, but the MX holes are the
-X-mirror of the correct Cherry MX pattern, so no MX switch rotation fits.
-Centre hole (5.1mm) and locating posts (+/-5.08mm, 1.75mm) are correct for
-5-pin MX. The naive fix (mirror the MX holes back) shorts COL to ROW: a
-correctly oriented MX pin lands 0.67mm from a KS-33 pin of the opposite net.
+The hybrid footprint originally had both switch patterns X-mirrored (MX holes
+mirrored, KS-33 holes mirrored relative to the ai03/marbastlib convention).
+Resolved physically with real MX and KS-33 switches and checked in on rev2
+as commit e1aa2d67 ("Flip hybrid switch footprint pads 1/2; update PCB +
+assembly"). Current board-space hole positions, window north, all separate,
+no merged holes:
 
-Fix direction (2026-12-26): **window north, holes NOT merged.** Keep four
-separate lead holes: KS-33 at board-space (-2.6, 5.75) and (4.4, 4.7),
-MX/GLP3 at (3.81, 2.54) and (-2.54, 5.08), with MX pad numbering assigned so
-the near pair (KS-33 COL and MX pin at (-2.54, 5.08), centres 0.67mm apart)
-is the same net. LED window stays north so the per-key LED shines through
-in MX mode.
+- Pad 1: MX/GLP3 (3.81, 2.54), KS-33 (2.6, 5.75); same-net spacing 3.43mm.
+- Pad 2: MX/GLP3 (-2.54, 5.08), KS-33 (-4.4, 4.7); same-net spacing 1.90mm.
+- Centre hole 5.1mm as pushed (5.25mm proposed below), locating posts
+  +/-5.08mm, 1.75mm, correct for 5-pin MX/GLP3.
 
-Geometry to be aware of: at 0.67mm centre spacing, 1.55mm drills overlap, so
-the near pair fabricates as one slot about 2.22mm long rather than two round
-holes. Same-net, so no short, and direct-soldered pins sit at their exact
-positions. Whether a Mill-Max receptacle seats and grips reliably in that
-slot is the open physical question; coupon test on the before-fab checklist.
+Keebio's hybrid footprint (MX-Alps-Choc_V1V2_KS-33-1U-NoLED-Alt, as used on
+the BFO-9000) is the same convention with KS-33 rotated 180 degrees
+(window south, MX window north); overlapping same-net holes with one switch
+type populated is their established approach. Umiko keeps both windows
+north so the per-key LED shines through in either mode.
 
-South-facing MX was considered and dropped: every hole separate with room to
-spare, but the LED window faces south in MX mode and the north per-key LED
-no longer shines through.
-
-![Hybrid footprint without merge, KS-33 and MX/GLP3 holes separate](docs/images/umiko-no-merge-holes.png)
+![Hybrid footprint after flip fix, proposed hole sizing](docs/images/umiko-should-have-holes.png)
 
 ### Proposed hole sizing
 
@@ -470,8 +464,7 @@ manufacturer drawing or a physical sample before claiming support.
 ### Before fab
 
 - Caliper KS-33 2.0 pin length/width (no manufacturer text spec found).
-- Test coupon: 1.5 / 1.55 / 1.6mm holes with the chosen socket, including
-  Mill-Max seating/grip in the near-pair slot.
+- Test coupon: 1.5 / 1.55 / 1.6mm holes with the chosen socket.
 - Case under-board clearance if using 3305-1.
 
 ## Stretch / Future Ideas
