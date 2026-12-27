@@ -403,22 +403,26 @@ Centre hole (5.1mm) and locating posts (+/-5.08mm, 1.75mm) are correct for
 5-pin MX. The naive fix (mirror the MX holes back) shorts COL to ROW: a
 correctly oriented MX pin lands 0.67mm from a KS-33 pin of the opposite net.
 
-Fix direction chosen 2026-12-26: **option A, window north, merged hole.**
-Renumber the MX pads and merge the near-coincident KS-33/MX pair into one
-shared hole at board-space (-2.57, 5.42). LED window stays north so the
-per-key LED shines through in MX mode. Each switch type's pin lands 0.34mm
-off the socket centre in the shared hole; judged fine at this spacing (any
-closer and one switch type would have to be chosen permanently). A coupon
-test fit is still on the before-fab checklist below as confirmation.
+Fix direction (2026-12-26): **window north, holes NOT merged.** Keep four
+separate lead holes: KS-33 at board-space (-2.6, 5.75) and (4.4, 4.7),
+MX/GLP3 at (3.81, 2.54) and (-2.54, 5.08), with MX pad numbering assigned so
+the near pair (KS-33 COL and MX pin at (-2.54, 5.08), centres 0.67mm apart)
+is the same net. LED window stays north so the per-key LED shines through
+in MX mode.
 
-The rejected alternative was south-facing MX (every hole separate, sockets
-fit with room to spare, but the LED window faces south in MX mode so the
-north per-key LED no longer shines through). It existed only as the one
-layout with no merged hole and no shorts; with option A chosen it is dropped.
+Geometry to be aware of: at 0.67mm centre spacing, 1.55mm drills overlap, so
+the near pair fabricates as one slot about 2.22mm long rather than two round
+holes. Same-net, so no short, and direct-soldered pins sit at their exact
+positions. Whether a Mill-Max receptacle seats and grips reliably in that
+slot is the open physical question; coupon test on the before-fab checklist.
 
-![Proposed hole sizing, options A and B](docs/images/umiko-should-have-holes.png)
+South-facing MX was considered and dropped: every hole separate with room to
+spare, but the LED window faces south in MX mode and the north per-key LED
+no longer shines through.
 
-### Proposed hole sizing (apply with either fix option)
+![Hybrid footprint without merge, KS-33 and MX/GLP3 holes separate](docs/images/umiko-no-merge-holes.png)
+
+### Proposed hole sizing
 
 | Feature | Proposed | Notes |
 |---|---|---|
@@ -466,8 +470,8 @@ manufacturer drawing or a physical sample before claiming support.
 ### Before fab
 
 - Caliper KS-33 2.0 pin length/width (no manufacturer text spec found).
-- Test coupon: 1.5 / 1.55 / 1.6mm holes with the chosen socket; merged-hole
-  offset-pin grip test if option A.
+- Test coupon: 1.5 / 1.55 / 1.6mm holes with the chosen socket, including
+  Mill-Max seating/grip in the near-pair slot.
 - Case under-board clearance if using 3305-1.
 
 ## Stretch / Future Ideas
